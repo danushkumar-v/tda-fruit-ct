@@ -1,5 +1,7 @@
 # tda-fruit-ct
 
+> **Status:** private research repository.
+
 Topological Data Analysis of fruit CT scans using persistent homology.
 
 ## Research questions
