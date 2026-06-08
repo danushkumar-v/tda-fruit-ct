@@ -47,18 +47,18 @@ BROWNING_SCORES_CSV = Path(r"D:Topological Data Analysis\browning_scores.csv")
 OUTPUT_PARENT_DIR = Path(r"D:Topological Data Analysis\TDA_Apple_CT")
 
 # Output folder name and ZIP name
-DATASET_NAME = "tda_apple_ct_group_dataset"
+DATASET_NAME = "tda_apple_ct_group_dataset_30_64res"
 
 # Recommended for first version
-RESOLUTIONS = [128]
+RESOLUTIONS = [64]
 
 # Later, only if computation remains feasible:
 # RESOLUTIONS = [128, 192]
 
 # Number of apples per browning group
-N_LOW = 4       # score 1-3
-N_MEDIUM = 4    # score 4-6
-N_HIGH = 4      # score 7-10
+N_LOW = 10      # score 1-3
+N_MEDIUM = 10    # score 4-6
+N_HIGH = 10      # score 7-10
 
 RANDOM_SEED = 42
 

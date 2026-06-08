@@ -1,0 +1,12 @@
+apple_id_raw,apple_id_norm,browning_score,browning_group,stack_key,n_tiff_files,match_score,selected_id
+58,58,8.0,high,CT_fdk_reconstructions\58,653,80.0,apple_001_high_score_8
+117,117,10.0,high,CT_fdk_reconstructions\117,584,180.0,apple_002_high_score_10
+98,98,10.0,high,CT_fdk_reconstructions\98,629,80.0,apple_003_high_score_10
+11,11,1.0,low,CT_fdk_reconstructions\11,619,80.0,apple_004_low_score_1
+5,5,2.0,low,CT_fdk_reconstructions\5,615,80.0,apple_005_low_score_2
+85,85,3.0,low,CT_fdk_reconstructions\85,630,80.0,apple_006_low_score_3
+91,91,3.0,low,CT_fdk_reconstructions\91,613,80.0,apple_007_low_score_3
+102,102,4.0,medium,CT_fdk_reconstructions\102,619,180.0,apple_008_medium_score_4
+40,40,4.0,medium,CT_fdk_reconstructions\40,623,80.0,apple_009_medium_score_4
+94,94,4.0,medium,CT_fdk_reconstructions\94,692,80.0,apple_010_medium_score_4
+28,28,6.0,medium,CT_fdk_reconstructions\28,622,80.0,apple_011_medium_score_6

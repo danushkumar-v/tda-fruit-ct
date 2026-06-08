@@ -1,0 +1,178 @@
+[
+  {
+    "selected_id": "apple_001_high_score_8",
+    "apple_id_raw": "58",
+    "browning_score": 8.0,
+    "browning_group": "high",
+    "stack_key": "CT_fdk_reconstructions\\58",
+    "n_tiff_files": 653,
+    "original_shape": [
+      653,
+      685,
+      698
+    ],
+    "resolutions": [
+      128
+    ]
+  },
+  {
+    "selected_id": "apple_002_high_score_10",
+    "apple_id_raw": "117",
+    "browning_score": 10.0,
+    "browning_group": "high",
+    "stack_key": "CT_fdk_reconstructions\\117",
+    "n_tiff_files": 584,
+    "original_shape": [
+      584,
+      553,
+      555
+    ],
+    "resolutions": [
+      128
+    ]
+  },
+  {
+    "selected_id": "apple_003_high_score_10",
+    "apple_id_raw": "98",
+    "browning_score": 10.0,
+    "browning_group": "high",
+    "stack_key": "CT_fdk_reconstructions\\98",
+    "n_tiff_files": 629,
+    "original_shape": [
+      629,
+      682,
+      672
+    ],
+    "resolutions": [
+      128
+    ]
+  },
+  {
+    "selected_id": "apple_004_low_score_1",
+    "apple_id_raw": "11",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\11",
+    "n_tiff_files": 619,
+    "original_shape": [
+      619,
+      610,
+      637
+    ],
+    "resolutions": [
+      128
+    ]
+  },
+  {
+    "selected_id": "apple_005_low_score_2",
+    "apple_id_raw": "5",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\5",
+    "n_tiff_files": 615,
+    "original_shape": [
+      615,
+      642,
+      631
+    ],
+    "resolutions": [
+      128
+    ]
+  },
+  {
+    "selected_id": "apple_006_low_score_3",
+    "apple_id_raw": "85",
+    "browning_score": 3.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\85",
+    "n_tiff_files": 630,
+    "original_shape": [
+      630,
+      699,
+      659
+    ],
+    "resolutions": [
+      128
+    ]
+  },
+  {
+    "selected_id": "apple_007_low_score_3",
+    "apple_id_raw": "91",
+    "browning_score": 3.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\91",
+    "n_tiff_files": 613,
+    "original_shape": [
+      613,
+      595,
+      617
+    ],
+    "resolutions": [
+      128
+    ]
+  },
+  {
+    "selected_id": "apple_008_medium_score_4",
+    "apple_id_raw": "102",
+    "browning_score": 4.0,
+    "browning_group": "medium",
+    "stack_key": "CT_fdk_reconstructions\\102",
+    "n_tiff_files": 619,
+    "original_shape": [
+      619,
+      664,
+      685
+    ],
+    "resolutions": [
+      128
+    ]
+  },
+  {
+    "selected_id": "apple_009_medium_score_4",
+    "apple_id_raw": "40",
+    "browning_score": 4.0,
+    "browning_group": "medium",
+    "stack_key": "CT_fdk_reconstructions\\40",
+    "n_tiff_files": 623,
+    "original_shape": [
+      623,
+      669,
+      648
+    ],
+    "resolutions": [
+      128
+    ]
+  },
+  {
+    "selected_id": "apple_010_medium_score_4",
+    "apple_id_raw": "94",
+    "browning_score": 4.0,
+    "browning_group": "medium",
+    "stack_key": "CT_fdk_reconstructions\\94",
+    "n_tiff_files": 692,
+    "original_shape": [
+      692,
+      633,
+      667
+    ],
+    "resolutions": [
+      128
+    ]
+  },
+  {
+    "selected_id": "apple_011_medium_score_6",
+    "apple_id_raw": "28",
+    "browning_score": 6.0,
+    "browning_group": "medium",
+    "stack_key": "CT_fdk_reconstructions\\28",
+    "n_tiff_files": 622,
+    "original_shape": [
+      622,
+      675,
+      671
+    ],
+    "resolutions": [
+      128
+    ]
+  }
+]
