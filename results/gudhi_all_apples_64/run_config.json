@@ -1,0 +1,17 @@
+{
+  "dataset_dir": "C:\\Users\\Jord Schafer\\Documents\\1. Universiteit\\1. Master\\Q4\\Topological Data Analysis\\Project\\tda-fruit-ct\\data\\tda_apple_ct_all_apples_64",
+  "processed_dir": "C:\\Users\\Jord Schafer\\Documents\\1. Universiteit\\1. Master\\Q4\\Topological Data Analysis\\Project\\tda-fruit-ct\\data\\tda_apple_ct_all_apples_64\\processed_64",
+  "results_dir": "C:\\Users\\Jord Schafer\\Documents\\1. Universiteit\\1. Master\\Q4\\Topological Data Analysis\\Project\\tda-fruit-ct\\results\\gudhi_all_apples_64",
+  "resolution": 64,
+  "filtration_type": "inverted",
+  "persistence_thresholds": [
+    0.005,
+    0.01,
+    0.02,
+    0.05
+  ],
+  "main_threshold": 0.02,
+  "betti_grid_points": 101,
+  "n_files": 120,
+  "elapsed_seconds": 391.70978307724
+}
