@@ -3,6 +3,8 @@ data/raw/
 data/interim/
 data/processed/
 data/synthetic/
+data/augmented/
+*.zip
 *.nii
 *.nii.gz
 *.mhd
