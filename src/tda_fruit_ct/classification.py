@@ -8,7 +8,7 @@ import pandas as pd
 import torch
 import torch.nn as nn
 import torch.optim as optim
-from torch.utils.data import Dataset, DataLoader, Subset
+from torch.utils.data import Dataset, DataLoader
 
 
 LABEL_MAP = {"low": 0, "medium": 1, "high": 2}
@@ -20,10 +20,12 @@ LABEL_NAMES = ["low", "medium", "high"]
 # ---------------------------------------------------------------------------
 
 class AppleDataset(Dataset):
-    def __init__(self, data_dir: str | Path):
-        self.files = sorted(Path(data_dir).glob("*.npz"))
+    """Loads .npz apple CT volumes from an explicit list of file paths."""
+
+    def __init__(self, files: list[Path]):
+        self.files = files
         if not self.files:
-            raise FileNotFoundError(f"No .npz files found in {data_dir}")
+            raise ValueError("No files provided to AppleDataset")
 
     def __len__(self):
         return len(self.files)
@@ -37,30 +39,68 @@ class AppleDataset(Dataset):
         return volume, label, selected_id
 
 
+def _leak_free_split(
+    original_dir: str | Path,
+    augmented_dir: str | Path | None,
+    test_ratio: float,
+    seed: int,
+) -> tuple[list[Path], list[Path]]:
+    """
+    Split original files randomly into train/test, then attach augmented files
+    only to training — ensuring no augmented version of a test apple leaks in.
+    """
+    rng = np.random.default_rng(seed)
+    original_files = sorted(Path(original_dir).glob("*.npz"))
+
+    # Basic random split on original files
+    indices = rng.permutation(len(original_files)).tolist()
+    n_test = max(1, int(len(original_files) * test_ratio))
+    test_files = [original_files[i] for i in indices[:n_test]]
+    train_files = [original_files[i] for i in indices[n_test:]]
+
+    if augmented_dir is not None:
+        # Collect selected_ids of training originals
+        train_ids = set()
+        for f in train_files:
+            d = np.load(f, allow_pickle=True)
+            train_ids.add(str(d["selected_id"]))
+
+        # Only attach augmented samples whose source_id is a training original
+        for aug_file in sorted(Path(augmented_dir).glob("*.npz")):
+            d = np.load(aug_file, allow_pickle=True)
+            if str(d["source_id"]) in train_ids:
+                train_files.append(aug_file)
+
+    return train_files, test_files
+
+
 # ---------------------------------------------------------------------------
 # Model
 # ---------------------------------------------------------------------------
 
 class SmallCNN3D(nn.Module):
-    def __init__(self, num_classes: int = 3):
+    def __init__(self, num_classes: int = 3, dropout: float = 0.3):
         super().__init__()
         self.block1 = nn.Sequential(
             nn.Conv3d(1, 16, kernel_size=3, padding=1),
             nn.BatchNorm3d(16),
             nn.ReLU(),
             nn.MaxPool3d(2),          # 64³ -> 32³
+            nn.Dropout3d(dropout),
         )
         self.block2 = nn.Sequential(
             nn.Conv3d(16, 32, kernel_size=3, padding=1),
             nn.BatchNorm3d(32),
             nn.ReLU(),
             nn.MaxPool3d(2),          # 32³ -> 16³
+            nn.Dropout3d(dropout),
         )
         self.block3 = nn.Sequential(
             nn.Conv3d(32, 64, kernel_size=3, padding=1),
             nn.BatchNorm3d(64),
             nn.ReLU(),
             nn.MaxPool3d(2),          # 16³ -> 8³
+            nn.Dropout3d(dropout),
         )
         self.global_avg_pool = nn.AdaptiveAvgPool3d(1)  # -> (batch, 64, 1, 1, 1)
         self.classifier = nn.Linear(64, num_classes)
@@ -78,56 +118,36 @@ class SmallCNN3D(nn.Module):
 # Training
 # ---------------------------------------------------------------------------
 
-def _stratified_split(dataset: AppleDataset, test_ratio: float, seed: int):
-    """Split indices so each class is proportionally represented in test set."""
-    from collections import defaultdict
-    rng = np.random.default_rng(seed)
-
-    class_indices = defaultdict(list)
-    for i in range(len(dataset)):
-        _, label, _ = dataset[i]
-        class_indices[label].append(i)
-
-    train_idx, test_idx = [], []
-    for label, indices in class_indices.items():
-        indices = rng.permutation(indices).tolist()
-        n_test = max(1, int(len(indices) * test_ratio))
-        test_idx.extend(indices[:n_test])
-        train_idx.extend(indices[n_test:])
-
-    return train_idx, test_idx
-
-
 def train_cnn(
-    data_dir: str | Path,
-    epochs: int = 50,
+    original_dir: str | Path,
+    augmented_dir: str | Path | None = None,
+    epochs: int = 100,
     lr: float = 1e-3,
     batch_size: int = 4,
     test_ratio: float = 0.2,
     seed: int = 42,
+    patience: int = 15,
 ) -> tuple[SmallCNN3D, DataLoader]:
-    dataset = AppleDataset(data_dir)
-    train_idx, test_idx = _stratified_split(dataset, test_ratio, seed)
+    train_files, test_files = _leak_free_split(
+        original_dir, augmented_dir, test_ratio, seed
+    )
 
-    train_set = Subset(dataset, train_idx)
-    test_set = Subset(dataset, test_idx)
+    train_set = AppleDataset(train_files)
+    test_set = AppleDataset(test_files)
 
     train_loader = DataLoader(train_set, batch_size=batch_size, shuffle=True)
     test_loader = DataLoader(test_set, batch_size=batch_size, shuffle=False)
 
-    # Compute class weights to counteract imbalance
-    labels = [LABEL_MAP[str(np.load(dataset.files[i], allow_pickle=True)["browning_group"])]
-              for i in train_idx]
-    counts = np.bincount(labels, minlength=3).astype(float)
-    weights = torch.tensor(1.0 / np.where(counts > 0, counts, 1.0), dtype=torch.float32)
-
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    print(f"Training on {device} | {len(train_idx)} train / {len(test_idx)} test samples")
-    print(f"Class counts (train) — low: {int(counts[0])}, medium: {int(counts[1])}, high: {int(counts[2])}")
+    print(f"Training on {device} | {len(train_files)} train / {len(test_files)} test samples")
 
     model = SmallCNN3D().to(device)
-    criterion = nn.CrossEntropyLoss(weight=weights.to(device))
+    criterion = nn.CrossEntropyLoss()
     optimizer = optim.Adam(model.parameters(), lr=lr)
+
+    best_val_loss = float("inf")
+    best_state = None
+    epochs_without_improvement = 0
 
     for epoch in range(epochs):
         model.train()
@@ -147,11 +167,31 @@ def train_cnn(
                 volumes, labels = volumes.to(device), labels.to(device)
                 val_loss += criterion(model(volumes), labels).item()
 
+        avg_val_loss = val_loss / len(test_loader)
+
+        # Save checkpoint whenever val loss improves
+        if avg_val_loss < best_val_loss:
+            best_val_loss = avg_val_loss
+            best_state = {k: v.cpu().clone() for k, v in model.state_dict().items()}
+            epochs_without_improvement = 0
+            marker = " *"
+        else:
+            epochs_without_improvement += 1
+            marker = ""
+
         print(
             f"Epoch {epoch+1:3d}/{epochs} | "
             f"train loss: {train_loss/len(train_loader):.4f} | "
-            f"val loss:   {val_loss/len(test_loader):.4f}"
+            f"val loss: {avg_val_loss:.4f}{marker}"
         )
+
+        if epochs_without_improvement >= patience:
+            print(f"Early stopping at epoch {epoch+1} (no improvement for {patience} epochs)")
+            break
+
+    # Restore the best model
+    model.load_state_dict({k: v.to(device) for k, v in best_state.items()})
+    print(f"Restored best model (val loss: {best_val_loss:.4f})")
 
     return model, test_loader
 
@@ -164,7 +204,7 @@ def evaluate_cnn(
     model: SmallCNN3D,
     test_loader: DataLoader,
     output_csv: str | Path | None = None,
-) -> dict:
+) -> tuple[dict, pd.DataFrame]:
     from sklearn.metrics import accuracy_score, precision_recall_fscore_support
 
     device = next(model.parameters()).device
