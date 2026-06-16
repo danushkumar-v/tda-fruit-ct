@@ -1,0 +1,11 @@
+Leave-one-out accuracy: 0.758
+
+              precision    recall  f1-score   support
+
+        high       0.00      0.00      0.00         3
+         low       0.98      0.80      0.88       109
+      medium       0.22      0.50      0.31         8
+
+    accuracy                           0.76       120
+   macro avg       0.40      0.43      0.40       120
+weighted avg       0.90      0.76      0.82       120

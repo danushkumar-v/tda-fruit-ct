@@ -1,0 +1,6 @@
+numpy
+pandas
+tifffile
+matplotlib
+tqdm
+gudhi

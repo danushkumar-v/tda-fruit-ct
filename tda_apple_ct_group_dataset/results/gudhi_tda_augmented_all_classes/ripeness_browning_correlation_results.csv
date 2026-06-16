@@ -1,0 +1,21 @@
+result_type,topological_feature,correlation_with_browning_score,p_value,interpretation
+Ripeness/browning association,H2_mean_lifetime,0.6952831582191255,5.919541756186949e-47,Feature tends to increase as browning score increases.
+Ripeness/browning association,H1_mean_lifetime,0.6861074021442305,2.6965976845456818e-45,Feature tends to increase as browning score increases.
+Ripeness/browning association,H2_total_lifetime,0.6773202394745056,9.17486627621344e-44,Feature tends to increase as browning score increases.
+Ripeness/browning association,H2_persistent_features,0.6733451711182702,4.3467548967101054e-43,Feature tends to increase as browning score increases.
+Ripeness/browning association,H1_max_lifetime,0.6723733622533866,6.334654534764622e-43,Feature tends to increase as browning score increases.
+Ripeness/browning association,H1_total_lifetime,0.6665843069904006,5.797814092040148e-42,Feature tends to increase as browning score increases.
+Ripeness/browning association,H0_mean_lifetime,0.6548853050367375,4.385054091250352e-40,Feature tends to increase as browning score increases.
+Ripeness/browning association,H0_total_lifetime,0.6271646105277467,5.9784201217080186e-36,Feature tends to increase as browning score increases.
+Ripeness/browning association,H0_persistent_features,0.5989824835838257,3.744547527680725e-32,Feature tends to increase as browning score increases.
+Ripeness/browning association,H1_persistent_features,0.5967762967633681,7.160084540984336e-32,Feature tends to increase as browning score increases.
+Ripeness/browning association,H0_features,0.4706018320253853,8.060174090317645e-19,Feature tends to increase as browning score increases.
+Ripeness/browning association,H1_betti_at_threshold,0.45461761189048305,1.5995595314961714e-17,Feature tends to increase as browning score increases.
+Ripeness/browning association,H2_betti_at_threshold,0.4541462011782631,1.742802020805337e-17,Feature tends to increase as browning score increases.
+Ripeness/browning association,H2_max_lifetime,0.2975230880093905,7.026755555740085e-08,Feature tends to increase as browning score increases.
+Ripeness/browning association,H1_features,0.25480692447550973,4.484961891131818e-06,Feature tends to increase as browning score increases.
+Ripeness/browning association,H0_betti_at_threshold,-0.1819992712869828,0.0011554684670357794,Feature tends to decrease as browning score increases.
+Ripeness/browning association,std_intensity,-0.1617043736795864,0.003950095778630719,Feature tends to decrease as browning score increases.
+Ripeness/browning association,mean_intensity,-0.05703096622240591,0.31220323959848156,Feature tends to decrease as browning score increases.
+Ripeness/browning association,H0_max_lifetime,0.014362095035984415,0.7992579699883825,Feature tends to increase as browning score increases.
+Ripeness/browning association,H2_features,-0.010219402165955469,0.8564077071667439,Feature tends to decrease as browning score increases.

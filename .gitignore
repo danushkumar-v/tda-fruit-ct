@@ -4,6 +4,9 @@ data/interim/
 data/processed/
 data/synthetic/
 data/augmented/
+
+# Augmentation preview thumbnails (regenerable; keep the repo light)
+**/previews/
 *.zip
 *.nii
 *.nii.gz

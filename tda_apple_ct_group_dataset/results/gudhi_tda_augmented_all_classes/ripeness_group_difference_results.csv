@@ -1,0 +1,21 @@
+result_type,interpretation,topological_feature,group_difference_statistic,p_value
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",H0_total_lifetime,214.28695601762138,2.938858856364454e-47
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",H1_total_lifetime,213.31118353000375,4.787017689471625e-47
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",H2_total_lifetime,212.58558972885362,6.880590703271696e-47
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",H2_mean_lifetime,209.68596376252253,2.932726089566021e-46
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",H1_mean_lifetime,206.7032671787838,1.3030342656988151e-45
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",H2_persistent_features,203.53199502303582,6.361929254235718e-45
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",H0_mean_lifetime,203.4247029878959,6.712541825376292e-45
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",H0_persistent_features,182.35475904592136,2.5244524729085543e-40
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",H1_persistent_features,165.49467369611907,1.1568797378530005e-36
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",H0_features,158.32766310525744,4.1647102366360865e-35
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",H1_max_lifetime,123.78908507227538,1.3168663996823613e-27
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",H2_betti_at_threshold,93.78459018801982,4.3145449396295225e-21
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",H1_betti_at_threshold,54.35760803804198,1.5717931429708434e-12
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",H1_features,51.64318737919093,6.106949752373101e-12
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",H2_max_lifetime,28.481517083335916,6.536076809775996e-07
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",H0_betti_at_threshold,18.635228985603234,8.982794021466766e-05
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",std_intensity,7.13838716660041,0.02817856818835325
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",H0_max_lifetime,4.467032319593159,0.10715100692178002
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",H2_features,0.9949367703603692,0.6080681070104821
+Ripeness group comparison,"Lower p-values mean the feature differs more across low, medium, and high browning groups.",mean_intensity,0.5652651054228954,0.7537967175380507
