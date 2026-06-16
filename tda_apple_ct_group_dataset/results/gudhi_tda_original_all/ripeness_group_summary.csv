@@ -1,0 +1,4 @@
+result_type,interpretation,ripeness_or_browning_group,H0_persistent_features,H1_persistent_features,H2_persistent_features,H2_total_lifetime,H2_max_lifetime
+Ripeness group summary,"Mean topology values for low, medium, and high browning apples.",high,2123.0,10967.0,11910.333333333334,1713.107713977496,0.7384577989578247
+Ripeness group summary,"Mean topology values for low, medium, and high browning apples.",low,2102.5688073394494,10633.660550458715,11616.165137614678,1600.2365754793543,0.7508127027695332
+Ripeness group summary,"Mean topology values for low, medium, and high browning apples.",medium,2296.0,11436.125,12251.75,1751.0931153967977,0.7237368524074554
