@@ -1,0 +1,2642 @@
+[
+  {
+    "selected_id": "apple_001_low_score_1",
+    "apple_id_raw": "1",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\1",
+    "n_tiff_files": 557,
+    "original_shape": [
+      557,
+      584,
+      586
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_010_low_score_1",
+    "apple_id_raw": "10",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\10",
+    "n_tiff_files": 609,
+    "original_shape": [
+      609,
+      600,
+      604
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_100_low_score_1",
+    "apple_id_raw": "100",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\100",
+    "n_tiff_files": 642,
+    "original_shape": [
+      642,
+      554,
+      566
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_101_low_score_1",
+    "apple_id_raw": "101",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\101",
+    "n_tiff_files": 515,
+    "original_shape": [
+      515,
+      594,
+      569
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_106_low_score_1",
+    "apple_id_raw": "106",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\106",
+    "n_tiff_files": 643,
+    "original_shape": [
+      643,
+      651,
+      654
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_107_low_score_1",
+    "apple_id_raw": "107",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\107",
+    "n_tiff_files": 611,
+    "original_shape": [
+      611,
+      666,
+      658
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_011_low_score_1",
+    "apple_id_raw": "11",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\11",
+    "n_tiff_files": 619,
+    "original_shape": [
+      619,
+      610,
+      637
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_110_low_score_1",
+    "apple_id_raw": "110",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\110",
+    "n_tiff_files": 597,
+    "original_shape": [
+      597,
+      639,
+      626
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_118_low_score_1",
+    "apple_id_raw": "118",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\118",
+    "n_tiff_files": 644,
+    "original_shape": [
+      644,
+      624,
+      666
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_014_low_score_1",
+    "apple_id_raw": "14",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\14",
+    "n_tiff_files": 620,
+    "original_shape": [
+      620,
+      539,
+      554
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_017_low_score_1",
+    "apple_id_raw": "17",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\17",
+    "n_tiff_files": 656,
+    "original_shape": [
+      656,
+      704,
+      690
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_002_low_score_1",
+    "apple_id_raw": "2",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\2",
+    "n_tiff_files": 598,
+    "original_shape": [
+      598,
+      628,
+      623
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_022_low_score_1",
+    "apple_id_raw": "22",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\22",
+    "n_tiff_files": 619,
+    "original_shape": [
+      619,
+      699,
+      674
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_025_low_score_1",
+    "apple_id_raw": "25",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\25",
+    "n_tiff_files": 518,
+    "original_shape": [
+      518,
+      604,
+      639
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_026_low_score_1",
+    "apple_id_raw": "26",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\26",
+    "n_tiff_files": 590,
+    "original_shape": [
+      590,
+      613,
+      583
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_003_low_score_1",
+    "apple_id_raw": "3",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\3",
+    "n_tiff_files": 476,
+    "original_shape": [
+      476,
+      582,
+      566
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_031_low_score_1",
+    "apple_id_raw": "31",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\31",
+    "n_tiff_files": 667,
+    "original_shape": [
+      667,
+      607,
+      590
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_032_low_score_1",
+    "apple_id_raw": "32",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\32",
+    "n_tiff_files": 602,
+    "original_shape": [
+      602,
+      635,
+      639
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_041_low_score_1",
+    "apple_id_raw": "41",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\41",
+    "n_tiff_files": 669,
+    "original_shape": [
+      669,
+      604,
+      596
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_042_low_score_1",
+    "apple_id_raw": "42",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\42",
+    "n_tiff_files": 599,
+    "original_shape": [
+      599,
+      630,
+      608
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_044_low_score_1",
+    "apple_id_raw": "44",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\44",
+    "n_tiff_files": 558,
+    "original_shape": [
+      558,
+      579,
+      565
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_046_low_score_1",
+    "apple_id_raw": "46",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\46",
+    "n_tiff_files": 552,
+    "original_shape": [
+      552,
+      582,
+      603
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_047_low_score_1",
+    "apple_id_raw": "47",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\47",
+    "n_tiff_files": 511,
+    "original_shape": [
+      511,
+      568,
+      591
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_048_low_score_1",
+    "apple_id_raw": "48",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\48",
+    "n_tiff_files": 623,
+    "original_shape": [
+      623,
+      643,
+      648
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_049_low_score_1",
+    "apple_id_raw": "49",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\49",
+    "n_tiff_files": 618,
+    "original_shape": [
+      618,
+      628,
+      638
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_050_low_score_1",
+    "apple_id_raw": "50",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\50",
+    "n_tiff_files": 616,
+    "original_shape": [
+      616,
+      619,
+      595
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_051_low_score_1",
+    "apple_id_raw": "51",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\51",
+    "n_tiff_files": 627,
+    "original_shape": [
+      627,
+      676,
+      663
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_056_low_score_1",
+    "apple_id_raw": "56",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\56",
+    "n_tiff_files": 554,
+    "original_shape": [
+      554,
+      615,
+      618
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_057_low_score_1",
+    "apple_id_raw": "57",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\57",
+    "n_tiff_files": 571,
+    "original_shape": [
+      571,
+      615,
+      621
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_059_low_score_1",
+    "apple_id_raw": "59",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\59",
+    "n_tiff_files": 555,
+    "original_shape": [
+      555,
+      576,
+      577
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_060_low_score_1",
+    "apple_id_raw": "60",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\60",
+    "n_tiff_files": 581,
+    "original_shape": [
+      581,
+      593,
+      610
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_061_low_score_1",
+    "apple_id_raw": "61",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\61",
+    "n_tiff_files": 613,
+    "original_shape": [
+      613,
+      606,
+      641
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_063_low_score_1",
+    "apple_id_raw": "63",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\63",
+    "n_tiff_files": 588,
+    "original_shape": [
+      588,
+      641,
+      647
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_064_low_score_1",
+    "apple_id_raw": "64",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\64",
+    "n_tiff_files": 529,
+    "original_shape": [
+      529,
+      585,
+      602
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_065_low_score_1",
+    "apple_id_raw": "65",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\65",
+    "n_tiff_files": 574,
+    "original_shape": [
+      574,
+      604,
+      618
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_068_low_score_1",
+    "apple_id_raw": "68",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\68",
+    "n_tiff_files": 554,
+    "original_shape": [
+      554,
+      653,
+      625
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_069_low_score_1",
+    "apple_id_raw": "69",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\69",
+    "n_tiff_files": 602,
+    "original_shape": [
+      602,
+      598,
+      635
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_071_low_score_1",
+    "apple_id_raw": "71",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\71",
+    "n_tiff_files": 591,
+    "original_shape": [
+      591,
+      613,
+      610
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_072_low_score_1",
+    "apple_id_raw": "72",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\72",
+    "n_tiff_files": 534,
+    "original_shape": [
+      534,
+      598,
+      583
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_073_low_score_1",
+    "apple_id_raw": "73",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\73",
+    "n_tiff_files": 566,
+    "original_shape": [
+      566,
+      680,
+      641
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_074_low_score_1",
+    "apple_id_raw": "74",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\74",
+    "n_tiff_files": 556,
+    "original_shape": [
+      556,
+      571,
+      604
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_078_low_score_1",
+    "apple_id_raw": "78",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\78",
+    "n_tiff_files": 603,
+    "original_shape": [
+      603,
+      647,
+      645
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_079_low_score_1",
+    "apple_id_raw": "79",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\79",
+    "n_tiff_files": 627,
+    "original_shape": [
+      627,
+      658,
+      652
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_081_low_score_1",
+    "apple_id_raw": "81",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\81",
+    "n_tiff_files": 550,
+    "original_shape": [
+      550,
+      601,
+      599
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_083_low_score_1",
+    "apple_id_raw": "83",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\83",
+    "n_tiff_files": 602,
+    "original_shape": [
+      602,
+      586,
+      609
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_084_low_score_1",
+    "apple_id_raw": "84",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\84",
+    "n_tiff_files": 567,
+    "original_shape": [
+      567,
+      619,
+      599
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_086_low_score_1",
+    "apple_id_raw": "86",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\86",
+    "n_tiff_files": 629,
+    "original_shape": [
+      629,
+      586,
+      608
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_088_low_score_1",
+    "apple_id_raw": "88",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\88",
+    "n_tiff_files": 606,
+    "original_shape": [
+      606,
+      596,
+      613
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_009_low_score_1",
+    "apple_id_raw": "9",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\9",
+    "n_tiff_files": 719,
+    "original_shape": [
+      719,
+      597,
+      618
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_092_low_score_1",
+    "apple_id_raw": "92",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\92",
+    "n_tiff_files": 548,
+    "original_shape": [
+      548,
+      619,
+      603
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_099_low_score_1",
+    "apple_id_raw": "99",
+    "browning_score": 1.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\99",
+    "n_tiff_files": 594,
+    "original_shape": [
+      594,
+      590,
+      608
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_103_low_score_2",
+    "apple_id_raw": "103",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\103",
+    "n_tiff_files": 613,
+    "original_shape": [
+      613,
+      653,
+      633
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_105_low_score_2",
+    "apple_id_raw": "105",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\105",
+    "n_tiff_files": 672,
+    "original_shape": [
+      672,
+      655,
+      646
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_108_low_score_2",
+    "apple_id_raw": "108",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\108",
+    "n_tiff_files": 541,
+    "original_shape": [
+      541,
+      594,
+      600
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_109_low_score_2",
+    "apple_id_raw": "109",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\109",
+    "n_tiff_files": 621,
+    "original_shape": [
+      621,
+      614,
+      622
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_112_low_score_2",
+    "apple_id_raw": "112",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\112",
+    "n_tiff_files": 534,
+    "original_shape": [
+      534,
+      614,
+      586
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_113_low_score_2",
+    "apple_id_raw": "113",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\113",
+    "n_tiff_files": 554,
+    "original_shape": [
+      554,
+      598,
+      621
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_114_low_score_2",
+    "apple_id_raw": "114",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\114",
+    "n_tiff_files": 620,
+    "original_shape": [
+      620,
+      594,
+      589
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_115_low_score_2",
+    "apple_id_raw": "115",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\115",
+    "n_tiff_files": 618,
+    "original_shape": [
+      618,
+      648,
+      634
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_119_low_score_2",
+    "apple_id_raw": "119",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\119",
+    "n_tiff_files": 593,
+    "original_shape": [
+      593,
+      697,
+      669
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_120_low_score_2",
+    "apple_id_raw": "120",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\120",
+    "n_tiff_files": 562,
+    "original_shape": [
+      562,
+      569,
+      581
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_013_low_score_2",
+    "apple_id_raw": "13",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\13",
+    "n_tiff_files": 630,
+    "original_shape": [
+      630,
+      618,
+      656
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_016_low_score_2",
+    "apple_id_raw": "16",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\16",
+    "n_tiff_files": 557,
+    "original_shape": [
+      557,
+      614,
+      587
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_018_low_score_2",
+    "apple_id_raw": "18",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\18",
+    "n_tiff_files": 576,
+    "original_shape": [
+      576,
+      605,
+      595
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_019_low_score_2",
+    "apple_id_raw": "19",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\19",
+    "n_tiff_files": 644,
+    "original_shape": [
+      644,
+      659,
+      685
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_020_low_score_2",
+    "apple_id_raw": "20",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\20",
+    "n_tiff_files": 677,
+    "original_shape": [
+      677,
+      598,
+      596
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_021_low_score_2",
+    "apple_id_raw": "21",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\21",
+    "n_tiff_files": 575,
+    "original_shape": [
+      575,
+      600,
+      606
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_029_low_score_2",
+    "apple_id_raw": "29",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\29",
+    "n_tiff_files": 642,
+    "original_shape": [
+      642,
+      646,
+      638
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_030_low_score_2",
+    "apple_id_raw": "30",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\30",
+    "n_tiff_files": 651,
+    "original_shape": [
+      651,
+      687,
+      677
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_033_low_score_2",
+    "apple_id_raw": "33",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\33",
+    "n_tiff_files": 582,
+    "original_shape": [
+      582,
+      589,
+      575
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_034_low_score_2",
+    "apple_id_raw": "34",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\34",
+    "n_tiff_files": 639,
+    "original_shape": [
+      639,
+      644,
+      660
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_035_low_score_2",
+    "apple_id_raw": "35",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\35",
+    "n_tiff_files": 540,
+    "original_shape": [
+      540,
+      581,
+      613
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_036_low_score_2",
+    "apple_id_raw": "36",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\36",
+    "n_tiff_files": 616,
+    "original_shape": [
+      616,
+      620,
+      641
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_037_low_score_2",
+    "apple_id_raw": "37",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\37",
+    "n_tiff_files": 582,
+    "original_shape": [
+      582,
+      608,
+      566
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_038_low_score_2",
+    "apple_id_raw": "38",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\38",
+    "n_tiff_files": 556,
+    "original_shape": [
+      556,
+      609,
+      640
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_039_low_score_2",
+    "apple_id_raw": "39",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\39",
+    "n_tiff_files": 576,
+    "original_shape": [
+      576,
+      602,
+      592
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_004_low_score_2",
+    "apple_id_raw": "4",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\4",
+    "n_tiff_files": 604,
+    "original_shape": [
+      604,
+      620,
+      653
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_043_low_score_2",
+    "apple_id_raw": "43",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\43",
+    "n_tiff_files": 622,
+    "original_shape": [
+      622,
+      669,
+      656
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_045_low_score_2",
+    "apple_id_raw": "45",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\45",
+    "n_tiff_files": 620,
+    "original_shape": [
+      620,
+      625,
+      619
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_005_low_score_2",
+    "apple_id_raw": "5",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\5",
+    "n_tiff_files": 615,
+    "original_shape": [
+      615,
+      642,
+      631
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_054_low_score_2",
+    "apple_id_raw": "54",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\54",
+    "n_tiff_files": 565,
+    "original_shape": [
+      565,
+      587,
+      577
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_055_low_score_2",
+    "apple_id_raw": "55",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\55",
+    "n_tiff_files": 611,
+    "original_shape": [
+      611,
+      638,
+      592
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_006_low_score_2",
+    "apple_id_raw": "6",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\6",
+    "n_tiff_files": 657,
+    "original_shape": [
+      657,
+      663,
+      666
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_062_low_score_2",
+    "apple_id_raw": "62",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\62",
+    "n_tiff_files": 631,
+    "original_shape": [
+      631,
+      608,
+      612
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_007_low_score_2",
+    "apple_id_raw": "7",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\7",
+    "n_tiff_files": 656,
+    "original_shape": [
+      656,
+      637,
+      633
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_070_low_score_2",
+    "apple_id_raw": "70",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\70",
+    "n_tiff_files": 651,
+    "original_shape": [
+      651,
+      672,
+      687
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_077_low_score_2",
+    "apple_id_raw": "77",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\77",
+    "n_tiff_files": 654,
+    "original_shape": [
+      654,
+      670,
+      636
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_008_low_score_2",
+    "apple_id_raw": "8",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\8",
+    "n_tiff_files": 550,
+    "original_shape": [
+      550,
+      641,
+      636
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_089_low_score_2",
+    "apple_id_raw": "89",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\89",
+    "n_tiff_files": 578,
+    "original_shape": [
+      578,
+      644,
+      603
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_090_low_score_2",
+    "apple_id_raw": "90",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\90",
+    "n_tiff_files": 590,
+    "original_shape": [
+      590,
+      574,
+      555
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_093_low_score_2",
+    "apple_id_raw": "93",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\93",
+    "n_tiff_files": 600,
+    "original_shape": [
+      600,
+      612,
+      603
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_095_low_score_2",
+    "apple_id_raw": "95",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\95",
+    "n_tiff_files": 555,
+    "original_shape": [
+      555,
+      571,
+      608
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_097_low_score_2",
+    "apple_id_raw": "97",
+    "browning_score": 2.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\97",
+    "n_tiff_files": 595,
+    "original_shape": [
+      595,
+      605,
+      588
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_104_low_score_3",
+    "apple_id_raw": "104",
+    "browning_score": 3.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\104",
+    "n_tiff_files": 586,
+    "original_shape": [
+      586,
+      640,
+      632
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_111_low_score_3",
+    "apple_id_raw": "111",
+    "browning_score": 3.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\111",
+    "n_tiff_files": 693,
+    "original_shape": [
+      693,
+      644,
+      632
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_116_low_score_3",
+    "apple_id_raw": "116",
+    "browning_score": 3.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\116",
+    "n_tiff_files": 639,
+    "original_shape": [
+      639,
+      645,
+      666
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_012_low_score_3",
+    "apple_id_raw": "12",
+    "browning_score": 3.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\12",
+    "n_tiff_files": 666,
+    "original_shape": [
+      666,
+      711,
+      701
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_015_low_score_3",
+    "apple_id_raw": "15",
+    "browning_score": 3.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\15",
+    "n_tiff_files": 673,
+    "original_shape": [
+      673,
+      689,
+      669
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_023_low_score_3",
+    "apple_id_raw": "23",
+    "browning_score": 3.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\23",
+    "n_tiff_files": 547,
+    "original_shape": [
+      547,
+      624,
+      580
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_024_low_score_3",
+    "apple_id_raw": "24",
+    "browning_score": 3.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\24",
+    "n_tiff_files": 616,
+    "original_shape": [
+      616,
+      599,
+      609
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_027_low_score_3",
+    "apple_id_raw": "27",
+    "browning_score": 3.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\27",
+    "n_tiff_files": 679,
+    "original_shape": [
+      679,
+      669,
+      670
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_066_low_score_3",
+    "apple_id_raw": "66",
+    "browning_score": 3.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\66",
+    "n_tiff_files": 596,
+    "original_shape": [
+      596,
+      661,
+      637
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_075_low_score_3",
+    "apple_id_raw": "75",
+    "browning_score": 3.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\75",
+    "n_tiff_files": 602,
+    "original_shape": [
+      602,
+      608,
+      622
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_076_low_score_3",
+    "apple_id_raw": "76",
+    "browning_score": 3.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\76",
+    "n_tiff_files": 615,
+    "original_shape": [
+      615,
+      601,
+      615
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_080_low_score_3",
+    "apple_id_raw": "80",
+    "browning_score": 3.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\80",
+    "n_tiff_files": 574,
+    "original_shape": [
+      574,
+      602,
+      612
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_082_low_score_3",
+    "apple_id_raw": "82",
+    "browning_score": 3.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\82",
+    "n_tiff_files": 613,
+    "original_shape": [
+      613,
+      658,
+      655
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_085_low_score_3",
+    "apple_id_raw": "85",
+    "browning_score": 3.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\85",
+    "n_tiff_files": 630,
+    "original_shape": [
+      630,
+      699,
+      659
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_087_low_score_3",
+    "apple_id_raw": "87",
+    "browning_score": 3.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\87",
+    "n_tiff_files": 579,
+    "original_shape": [
+      579,
+      634,
+      631
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_091_low_score_3",
+    "apple_id_raw": "91",
+    "browning_score": 3.0,
+    "browning_group": "low",
+    "stack_key": "CT_fdk_reconstructions\\91",
+    "n_tiff_files": 613,
+    "original_shape": [
+      613,
+      595,
+      617
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_102_medium_score_4",
+    "apple_id_raw": "102",
+    "browning_score": 4.0,
+    "browning_group": "medium",
+    "stack_key": "CT_fdk_reconstructions\\102",
+    "n_tiff_files": 619,
+    "original_shape": [
+      619,
+      664,
+      685
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_040_medium_score_4",
+    "apple_id_raw": "40",
+    "browning_score": 4.0,
+    "browning_group": "medium",
+    "stack_key": "CT_fdk_reconstructions\\40",
+    "n_tiff_files": 623,
+    "original_shape": [
+      623,
+      669,
+      648
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_052_medium_score_4",
+    "apple_id_raw": "52",
+    "browning_score": 4.0,
+    "browning_group": "medium",
+    "stack_key": "CT_fdk_reconstructions\\52",
+    "n_tiff_files": 591,
+    "original_shape": [
+      591,
+      639,
+      668
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_053_medium_score_4",
+    "apple_id_raw": "53",
+    "browning_score": 4.0,
+    "browning_group": "medium",
+    "stack_key": "CT_fdk_reconstructions\\53",
+    "n_tiff_files": 577,
+    "original_shape": [
+      577,
+      627,
+      595
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_094_medium_score_4",
+    "apple_id_raw": "94",
+    "browning_score": 4.0,
+    "browning_group": "medium",
+    "stack_key": "CT_fdk_reconstructions\\94",
+    "n_tiff_files": 692,
+    "original_shape": [
+      692,
+      633,
+      667
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_096_medium_score_4",
+    "apple_id_raw": "96",
+    "browning_score": 4.0,
+    "browning_group": "medium",
+    "stack_key": "CT_fdk_reconstructions\\96",
+    "n_tiff_files": 575,
+    "original_shape": [
+      575,
+      654,
+      682
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_067_medium_score_5",
+    "apple_id_raw": "67",
+    "browning_score": 5.0,
+    "browning_group": "medium",
+    "stack_key": "CT_fdk_reconstructions\\67",
+    "n_tiff_files": 582,
+    "original_shape": [
+      582,
+      693,
+      656
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_028_medium_score_6",
+    "apple_id_raw": "28",
+    "browning_score": 6.0,
+    "browning_group": "medium",
+    "stack_key": "CT_fdk_reconstructions\\28",
+    "n_tiff_files": 622,
+    "original_shape": [
+      622,
+      675,
+      671
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_058_high_score_8",
+    "apple_id_raw": "58",
+    "browning_score": 8.0,
+    "browning_group": "high",
+    "stack_key": "CT_fdk_reconstructions\\58",
+    "n_tiff_files": 653,
+    "original_shape": [
+      653,
+      685,
+      698
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_117_high_score_10",
+    "apple_id_raw": "117",
+    "browning_score": 10.0,
+    "browning_group": "high",
+    "stack_key": "CT_fdk_reconstructions\\117",
+    "n_tiff_files": 584,
+    "original_shape": [
+      584,
+      553,
+      555
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  },
+  {
+    "selected_id": "apple_098_high_score_10",
+    "apple_id_raw": "98",
+    "browning_score": 10.0,
+    "browning_group": "high",
+    "stack_key": "CT_fdk_reconstructions\\98",
+    "n_tiff_files": 629,
+    "original_shape": [
+      629,
+      682,
+      672
+    ],
+    "processed_shape": [
+      64,
+      64,
+      64
+    ],
+    "resolution": 64,
+    "downsample_method": "nearest",
+    "percentile_low": 0.5,
+    "percentile_high": 99.5
+  }
+]
