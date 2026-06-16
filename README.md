@@ -4,6 +4,11 @@
 
 Topological Data Analysis of fruit CT scans using persistent homology (GUDHI).
 
+> **New here? Read [`IMPLEMENTATION_MANUAL.md`](IMPLEMENTATION_MANUAL.md) first.**
+> It covers setup, the data layout, how to run the analysis pipeline
+> (`analysis/`), the precomputed experiments (`tda_apple_ct_group_dataset/`), and
+> how to build the report (`report/`).
+
 ## Research questions
 
 1. **Cavity detection** — Use H₂ persistent homology on 3-D CT volumes to detect and
