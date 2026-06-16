@@ -1,0 +1,235 @@
+\documentclass[a4paper,UKenglish,cleveref,autoref,thm-restate]{lipics-v2021}
+
+\bibliographystyle{plainurl}
+
+\title{Detecting Internal Browning in Kanzi Apples via Topological Data Analysis: A Comparison with Convolutional Neural Networks}
+
+\author{Angelo Filiol de Raimond}{Eindhoven University of Technology, The Netherlands}{}{}{}
+
+\author{Martijn van Manen}{Eindhoven University of Technology, The Netherlands}{}{}{}
+
+\author{Akshay Nair}{Eindhoven University of Technology, The Netherlands}{}{}{}
+
+\author{Jord Sch\"{a}fer}{Eindhoven University of Technology, The Netherlands}{}{}{}
+
+\author{Danushkumar Venkadesh}{Eindhoven University of Technology, The Netherlands}{}{}{}
+
+\authorrunning{A. Filiol de Raimond, M. van Manen, A. Nair, J. Sch\"{a}fer, D. Venkadesh}
+
+\Copyright{Angelo Filiol de Raimond, Martijn van Manen, Akshay Nair, Jord Sch\"{a}fer, and Danushkumar Venkadesh}
+
+\ccsdesc[300]{Mathematics of computing~Algebraic topology}
+\ccsdesc[300]{Computing methodologies~Image processing}
+\ccsdesc[100]{Applied computing~Agriculture}
+
+\keywords{Topological Data Analysis, Persistent Homology, CT Imaging, Internal Browning, Apple Quality, Cubical Filtration, Convolutional Neural Networks}
+
+\acknowledgements{We thank the TU/e course staff for their guidance throughout this project.}
+
+%% -----------------------------------------------------------------------
+%% Editor macros (do not edit)
+%% -----------------------------------------------------------------------
+\EventEditors{}
+\EventNoEds{0}
+\EventLongTitle{TU/e 2IMA30 Topological Data Analysis 2026}
+\EventShortTitle{TDA Project 2025--2026}
+\EventAcronym{TDA}
+\EventYear{2026}
+\EventDate{June 2026}
+\EventLocation{Eindhoven, The Netherlands}
+\EventLogo{}
+\SeriesVolume{0}
+\ArticleNo{0}
+%% -----------------------------------------------------------------------
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Internal browning is a physiological disorder affecting Kanzi apples during
+long-term controlled-atmosphere storage, causing economic losses that are
+invisible to external inspection. We investigate whether Topological Data
+Analysis (TDA), specifically persistent homology computed on three-dimensional
+X-ray computed tomography (CT) volumes via cubical filtrations, can detect and
+quantify this disorder. We vectorise persistence diagrams into persistence images
+and Betti curves, and train classical machine-learning classifiers on these
+topological descriptors. We compare classification performance against a
+convolutional neural network (CNN) baseline trained on raw voxel data,
+analysing the trade-off between interpretability and predictive accuracy.
+\end{abstract}
+
+%% =======================================================================
+\section{Dataset, Features of Interest, and Research Questions}
+\label{sec:dataset}
+%% =======================================================================
+
+\subsection{Dataset Description}
+
+We use the publicly available dataset of Schut, Trull, and Couv\'{e}e~\cite{Schut2023},
+hosted on Zenodo under a CC-BY~4.0 licence and published by the Computational
+Imaging group at Centrum Wiskunde \& Informatica (CWI), Amsterdam. The dataset
+contains three-dimensional X-ray computed tomography scans of \textbf{120 Kanzi
+apples} acquired after long-term controlled-atmosphere (CA) storage (4\,\textdegree C,
+1\,kPa O\textsubscript{2}, 1.5\,kPa CO\textsubscript{2}, eight months), along
+with slice photographs and visual browning scores recorded in
+\texttt{browning\_scores.csv}.
+
+\paragraph*{Acquisition and format.}
+Scans were acquired with a CT scanner at a voxel size of approximately
+\textbf{130\,\textmu m} in all three dimensions~\cite{Schut2024detection}.
+Each volume is provided as a compressed NIfTI file (\texttt{.nii.gz}).
+Raw voxel intensities encode local X-ray attenuation: high values correspond to
+dense flesh and low values to air pockets or degraded tissue. Prior to TDA,
+each volume is downsampled to $64^3$\,voxels to keep cubical persistence
+computation tractable (under 10\,s on a standard laptop), normalised to
+$[0, 1]$, and background-masked at a threshold of $0.05$ to suppress air
+outside the fruit.
+
+\paragraph*{Labels.}
+Each apple is assigned a discrete \textbf{browning score} on an ordinal scale
+by a trained human assessor performing a destructive cross-section evaluation
+after scanning. Browning types include radial flesh browning, core browning,
+senescent breakdown, and diffuse flesh browning~\cite{Schut2023arxiv}. For
+binary classification experiments we define an apple as \emph{affected} when
+the browning score exceeds a threshold to be determined from the score
+distribution in \texttt{browning\_scores.csv}; a 20-apple subset stored under
+regular air conditions for one month serves as a healthy control.
+
+\subsection{Interesting Features and Topological Interpretation}
+
+Internal browning in Kanzi apples manifests as \textbf{enclosed low-density
+regions}---cavities, voids, and discoloured flesh---embedded within otherwise
+dense fruit tissue. This structure is particularly well-suited to a TDA
+approach: the three homology dimensions computed by persistent homology over the
+cubical filtration $f = 1 - \rho$ (where $\rho$ is the normalised attenuation,
+so that solid flesh appears first in the filtration) each carry a distinct
+biological meaning.
+
+\begin{description}
+    \item[$H_0$ (connected components).] Each bar represents a separate blob of
+    high-attenuation material. A healthy apple has a single very persistent
+    $H_0$ feature (the whole fruit). Additional persistent components indicate
+    structural fragmentation of the flesh, a symptom of advanced breakdown.
+
+    \item[$H_1$ (tunnels and loops).] $H_1$ features correspond to handle-like
+    structures through dense material. In healthy apples these arise from the
+    vascular bundles connecting the core to the flesh. An increase in persistent
+    $H_1$ features can indicate channel-like browning connecting separate
+    cavities.
+
+    \item[$H_2$ (enclosed cavities).] These are the most diagnostically
+    relevant features: each $H_2$ bar represents an enclosed void surrounded
+    by denser tissue, corresponding directly to an internal browning cavity.
+    The \emph{persistence} (death minus birth) is proportional to the depth and
+    volume of the cavity, while the \emph{birth value} reflects the density
+    contrast between the void and the surrounding flesh. This interpretation is
+    consistent with the known CT signature of internal browning, where affected
+    regions appear as dark voids in the scan~\cite{Schut2024detection}.
+\end{description}
+
+A key advantage of this topological viewpoint is that it is
+\textbf{invariant to rotation and translation} of the apple within the scanner,
+requires no manual segmentation, and is robust to minor variations in scanning
+protocol.
+
+\subsection{Research Questions}
+
+Our study addresses the following questions:
+
+\begin{enumerate}
+    \item \textbf{Discriminability.} Do topological descriptors (persistence
+    images, Betti curves) derived from $H_0$, $H_1$, and $H_2$ diagrams carry
+    sufficient information to classify Kanzi apples as healthy or internally
+    browned?
+
+    \item \textbf{Homology dimension relevance.} Which homology dimension
+    contributes most to classification accuracy, and does combining all three
+    dimensions improve performance over using $H_2$ alone?
+
+    \item \textbf{Comparison with CNN baseline.} How does a TDA-based classifier
+    (e.g.\ SVM or random forest on persistence image vectors) compare to a
+    convolutional neural network trained directly on 3D CT volumes, in terms of
+    accuracy, interpretability, and data efficiency?
+
+    \item \textbf{Correlation with browning severity.} Beyond binary
+    classification, can TDA descriptors predict the \emph{degree} of browning
+    as a regression task, and does $H_2$ persistence correlate monotonically
+    with the human-assigned browning score?
+\end{enumerate}
+
+%% =======================================================================
+\section{Related Work}
+\label{sec:related}
+%% =======================================================================
+
+\paragraph*{Persistent homology for image analysis.}
+Persistent homology extracts multiscale structural information from images by
+tracking connected components ($H_0$), loops ($H_1$), and enclosed voids ($H_2$)
+across intensity thresholds, producing a compact, vectorisable
+summary~\cite{Edelsbrunner2010,Zomorodian2005}. Vectorisations such as
+persistence images~\cite{Adams2017} and persistence
+landscapes~\cite{VerHoef2023} make these summaries directly compatible with
+standard machine-learning pipelines. Ver Hoef et al.~\cite{VerHoef2023}
+provide an accessible primer demonstrating how PH combined with persistence
+landscapes and a support vector machine can classify mesoscale cloud patterns
+from satellite imagery, and discuss in detail the image-level texture features
+that drive the topological signal.
+
+\paragraph*{TDA in medical imaging.}
+Vandaele et al.~\cite{Vandaele2023} show that topological features derived from
+persistent homology capture complementary information to radiomic features for
+lung tumour histology prediction from thoracic CT images, improving
+benign-vs-malignant and adenocarcinoma-vs-squamous-cell-carcinoma
+classification. This establishes a direct precedent for applying cubical
+persistent homology to 3D CT volumes for tissue characterisation---a setting
+structurally analogous to ours, where the signal of interest (browning cavities)
+also manifests as intensity anomalies embedded within a denser background.
+
+\paragraph*{CT-based internal browning detection.}
+Schut et al.~\cite{Schut2024detection} demonstrate that internal browning in
+intact Kanzi and Braeburn apples can be detected from a single CT slice, by
+measuring the area percentage of low-intensity voids after thresholding. Their
+image-processing pipeline achieves good discrimination but relies on a manually
+tuned grey-level threshold and discards the global topological structure of the
+void distribution. Our approach replaces this scalar summary with a
+multidimensional topological descriptor that captures the number, size, and
+spatial organisation of cavities simultaneously.
+
+\paragraph*{Gaps.}
+To our knowledge, no prior work applies persistent homology to 3D CT volumes of
+fruit for quality assessment, nor directly compares TDA-based classifiers to CNN
+baselines on such data. The present study addresses both gaps.
+
+%% =======================================================================
+\section{TDA Technique}
+\label{sec:tda}
+%% =======================================================================
+
+\textbf{[TODO]}
+
+%% =======================================================================
+\section{Implementation}
+\label{sec:implementation}
+%% =======================================================================
+
+\textbf{[TODO]}
+
+%% =======================================================================
+\section{Results and Analysis}
+\label{sec:results}
+%% =======================================================================
+
+\textbf{[TODO]}
+
+%% =======================================================================
+\section{Conclusions and Future Work}
+\label{sec:conclusions}
+%% =======================================================================
+
+\textbf{[TODO]}
+
+%% =======================================================================
+\bibliography{tda_kanzi_references}
+
+\end{document}
