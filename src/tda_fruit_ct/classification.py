@@ -1,5 +1,3 @@
-from __future__ import annotations
-
 from pathlib import Path
 
 import numpy as np
@@ -236,6 +234,15 @@ def grouped_cv_cnn(
         results_df.to_csv(output_csv, index=False)
 
     return metrics, results_df
+
+
+if __name__ == "__main__":
+    grouped_cv_cnn(
+        original_dir="data/tda_apple_ct_group_dataset/processed_64",
+        augmented_dir="data/augmented/processed_64",
+        n_folds=120,
+        output_csv="results/results_cnn_loao.csv",
+    )
 
 
 def evaluate_cnn(model, test_loader, output_csv=None):
