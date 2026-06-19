@@ -196,6 +196,8 @@ def grouped_cv_cnn(
         for a in train_apples:
             train_files.extend(aug_by_source.get(a["selected_id"], []))
         test_files = [a["file"] for a in test_apples]
+        for a in test_apples:
+            test_files.extend(aug_by_source.get(a["selected_id"], []))
 
         print(f"Fold {fold_idx + 1}/{n_folds}")
         model, _ = _train_one_fold(train_files, test_files, device, epochs, lr, batch_size, patience)
