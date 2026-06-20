@@ -184,12 +184,27 @@ def grouped_cv_cnn(
     for cls_apples in by_class.values():
         for i, apple in enumerate(cls_apples):
             fold_assignments[i % n_folds].append(apple)
+    fold_assignments = [f for f in fold_assignments if f]
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     all_ids, all_true, all_pred, all_conf = [], [], [], []
 
+    # Resume from existing CSV if present
+    completed_ids = set()
+    if output_csv is not None and Path(output_csv).exists():
+        existing = pd.read_csv(output_csv)
+        completed_ids = set(existing["selected_id"].tolist())
+        all_ids = existing["selected_id"].tolist()
+        all_true = [LABEL_MAP[l] for l in existing["true_label"]]
+        all_pred = [LABEL_MAP[l] for l in existing["predicted_label"]]
+        all_conf = existing["confidence"].tolist()
+        print(f"Resuming: {len(completed_ids)} apples already done")
+
     for fold_idx, test_apples in enumerate(fold_assignments):
         test_ids = {a["selected_id"] for a in test_apples}
+        if test_ids.issubset(completed_ids):
+            continue
+
         train_apples = [a for a in apples if a["selected_id"] not in test_ids]
 
         train_files = [a["file"] for a in train_apples]
@@ -199,7 +214,7 @@ def grouped_cv_cnn(
         for a in test_apples:
             test_files.extend(aug_by_source.get(a["selected_id"], []))
 
-        print(f"Fold {fold_idx + 1}/{n_folds}")
+        print(f"Fold {fold_idx + 1}/{len(fold_assignments)}")
         model, _ = _train_one_fold(train_files, test_files, device, epochs, lr, batch_size, patience)
 
         model.eval()
@@ -213,6 +228,15 @@ def grouped_cv_cnn(
                 all_true.extend(labels.numpy())
                 all_pred.extend(preds)
                 all_conf.extend(confs)
+
+        if output_csv is not None:
+            Path(output_csv).parent.mkdir(parents=True, exist_ok=True)
+            pd.DataFrame({
+                "selected_id": all_ids,
+                "true_label": [LABEL_NAMES[i] for i in all_true],
+                "predicted_label": [LABEL_NAMES[i] for i in all_pred],
+                "confidence": all_conf,
+            }).to_csv(output_csv, index=False)
 
     true_names = [LABEL_NAMES[i] for i in all_true]
     pred_names = [LABEL_NAMES[i] for i in all_pred]
@@ -232,7 +256,6 @@ def grouped_cv_cnn(
     })
 
     if output_csv is not None:
-        Path(output_csv).parent.mkdir(parents=True, exist_ok=True)
         results_df.to_csv(output_csv, index=False)
 
     return metrics, results_df
