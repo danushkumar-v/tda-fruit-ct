@@ -23,16 +23,16 @@ class AppleDataset(Dataset):
 
     def __getitem__(self, idx):
         f = np.load(self.files[idx], allow_pickle=True)
-        volume = torch.tensor(f["volume"], dtype=torch.float32).unsqueeze(0)
+        volume = torch.tensor(f["volume"], dtype=torch.float32).unsqueeze(0)  # add channel dim
         label = LABEL_MAP[str(f["browning_group"])]
         selected_id = str(f["selected_id"])
         return volume, label, selected_id
 
 
-
 class SmallCNN3D(nn.Module):
     def __init__(self, num_classes=3, dropout=0.3):
         super().__init__()
+        # three conv blocks each halving spatial dims via MaxPool
         self.block1 = nn.Sequential(
             nn.Conv3d(1, 16, kernel_size=3, padding=1),
             nn.BatchNorm3d(16),
@@ -54,7 +54,7 @@ class SmallCNN3D(nn.Module):
             nn.MaxPool3d(2),
             nn.Dropout3d(dropout),
         )
-        self.global_avg_pool = nn.AdaptiveAvgPool3d(1)
+        self.global_avg_pool = nn.AdaptiveAvgPool3d(1)  # collapses spatial dims to a single vector
         self.classifier = nn.Linear(64, num_classes)
 
     def forward(self, x):
@@ -62,7 +62,7 @@ class SmallCNN3D(nn.Module):
         x = self.block2(x)
         x = self.block3(x)
         x = self.global_avg_pool(x)
-        x = x.view(x.size(0), -1)
+        x = x.view(x.size(0), -1)  # flatten to (batch, 64)
         return self.classifier(x)
 
 
@@ -101,12 +101,11 @@ def _train_one_fold(train_files, test_files, device, epochs, lr, batch_size, pat
         else:
             no_improve += 1
 
-        if no_improve >= patience:
+        if no_improve >= patience:  # early stopping
             break
 
     model.load_state_dict({k: v.to(device) for k, v in best_state.items()})
     return model, test_loader
-
 
 
 def grouped_cv_cnn(
@@ -130,12 +129,14 @@ def grouped_cv_cnn(
         d = np.load(f, allow_pickle=True)
         apples.append({"file": f, "selected_id": str(d["selected_id"]), "group": str(d["browning_group"])})
 
+    # map each original apple id to its augmented copies
     aug_by_source = {}
     for f in augmented_files:
         d = np.load(f, allow_pickle=True)
         src = str(d["source_id"])
         aug_by_source.setdefault(src, []).append(f)
 
+    # shuffle each class then spread evenly across folds
     rng = np.random.default_rng(seed)
     by_class = {"low": [], "medium": [], "high": []}
     for apple in apples:
@@ -147,7 +148,7 @@ def grouped_cv_cnn(
     for cls_apples in by_class.values():
         for i, apple in enumerate(cls_apples):
             fold_assignments[i % n_folds].append(apple)
-    fold_assignments = [f for f in fold_assignments if f]
+    fold_assignments = [f for f in fold_assignments if f]  # drop empty folds
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     all_ids, all_true, all_pred, all_conf = [], [], [], []
@@ -170,9 +171,11 @@ def grouped_cv_cnn(
 
         train_apples = [a for a in apples if a["selected_id"] not in test_ids]
 
+        # train: remaining originals + their augmented copies
         train_files = [a["file"] for a in train_apples]
         for a in train_apples:
             train_files.extend(aug_by_source.get(a["selected_id"], []))
+        # test: held-out originals + their augmented copies
         test_files = [a["file"] for a in test_apples]
         for a in test_apples:
             test_files.extend(aug_by_source.get(a["selected_id"], []))
@@ -231,5 +234,3 @@ if __name__ == "__main__":
         n_folds=120,
         output_csv="results/results_cnn_loao.csv",
     )
-
-
