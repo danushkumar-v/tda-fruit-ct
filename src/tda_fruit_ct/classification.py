@@ -29,28 +29,6 @@ class AppleDataset(Dataset):
         return volume, label, selected_id
 
 
-def _leak_free_split(original_dir, augmented_dir, test_ratio, seed):
-    rng = np.random.default_rng(seed)
-    original_files = sorted(Path(original_dir).glob("*.npz"))
-
-    indices = rng.permutation(len(original_files)).tolist()
-    n_test = max(1, int(len(original_files) * test_ratio))
-    test_files = [original_files[i] for i in indices[:n_test]]
-    train_files = [original_files[i] for i in indices[n_test:]]
-
-    if augmented_dir is not None:
-        train_ids = set()
-        for f in train_files:
-            d = np.load(f, allow_pickle=True)
-            train_ids.add(str(d["selected_id"]))
-
-        for aug_file in sorted(Path(augmented_dir).glob("*.npz")):
-            d = np.load(aug_file, allow_pickle=True)
-            if str(d["source_id"]) in train_ids:
-                train_files.append(aug_file)
-
-    return train_files, test_files
-
 
 class SmallCNN3D(nn.Module):
     def __init__(self, num_classes=3, dropout=0.3):
@@ -129,21 +107,6 @@ def _train_one_fold(train_files, test_files, device, epochs, lr, batch_size, pat
     model.load_state_dict({k: v.to(device) for k, v in best_state.items()})
     return model, test_loader
 
-
-def train_cnn(
-    original_dir,
-    augmented_dir=None,
-    epochs=100,
-    lr=1e-3,
-    batch_size=4,
-    test_ratio=0.2,
-    seed=42,
-    patience=15,
-):
-    train_files, test_files = _leak_free_split(original_dir, augmented_dir, test_ratio, seed)
-    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    model, test_loader = _train_one_fold(train_files, test_files, device, epochs, lr, batch_size, patience)
-    return model, test_loader
 
 
 def grouped_cv_cnn(
@@ -270,44 +233,3 @@ if __name__ == "__main__":
     )
 
 
-def evaluate_cnn(model, test_loader, output_csv=None):
-    from sklearn.metrics import accuracy_score, precision_recall_fscore_support
-
-    device = next(model.parameters()).device
-    model.eval()
-
-    all_ids, all_true, all_pred, all_conf = [], [], [], []
-
-    with torch.no_grad():
-        for volumes, labels, ids in test_loader:
-            volumes = volumes.to(device)
-            probs = torch.softmax(model(volumes), dim=1)
-            preds = probs.argmax(dim=1).cpu().numpy()
-            confs = probs.max(dim=1).values.cpu().numpy()
-            all_ids.extend(ids)
-            all_true.extend(labels.numpy())
-            all_pred.extend(preds)
-            all_conf.extend(confs)
-
-    true_names = [LABEL_NAMES[i] for i in all_true]
-    pred_names = [LABEL_NAMES[i] for i in all_pred]
-
-    accuracy = accuracy_score(all_true, all_pred)
-    precision, recall, f1, _ = precision_recall_fscore_support(all_true, all_pred, average="macro", zero_division=0)
-
-    metrics = {"accuracy": accuracy, "precision_macro": precision, "recall_macro": recall, "f1_macro": f1}
-
-    print(f"accuracy: {accuracy:.4f}, f1: {f1:.4f}")
-
-    results_df = pd.DataFrame({
-        "selected_id": all_ids,
-        "true_label": true_names,
-        "predicted_label": pred_names,
-        "confidence": all_conf,
-    })
-
-    if output_csv is not None:
-        Path(output_csv).parent.mkdir(parents=True, exist_ok=True)
-        results_df.to_csv(output_csv, index=False)
-
-    return metrics, results_df
