@@ -1,8 +1,38 @@
-# Report (LIPIcs template and figures)
+# Report (templates and figures)
 
-The professor's template is the **LIPIcs v2021** (Dagstuhl) LaTeX class.
+Two ready-to-use LaTeX builds of the same report are provided:
 
-## Use this for Overleaf: `overleaf/`
+| Folder | Template | Pages | When to use |
+|--------|----------|-------|-------------|
+| [`overleaf/`](overleaf/) | LIPIcs v2021 (the suggested template) | 13 | **Canonical, maintained version.** Research questions finalised; submit this. |
+| [`custom/`](custom/) | Custom two-column (article) | 10 | Secondary, denser layout. May lag on wording until re-synced. |
+
+Both are self-contained: zip the folder and upload to Overleaf (compiler
+pdfLaTeX, main document `main.tex`). Both use the same high-resolution PNG
+figures and the same curated `tda_kanzi_references.bib`.
+
+The research questions in `overleaf/` are finalised: the CNN is reported as a
+preliminary baseline for context rather than a matched comparison, so there is no
+open `% TODO`.
+
+## Custom two-column template: `custom/`
+
+A compact, professional `article`-based layout: 1.8 cm margins, two columns,
+10 pt Times-like text, `microtype` justification, accent-coloured section
+headings, full-width figures via `figure*`. It fits the full report in 10 pages
+with much less whitespace than LIPIcs, which both reads better and leaves room
+within the line limit. No external class file is needed (only standard Overleaf
+packages: `newtx`, `natbib`, `titlesec`, `caption`, `geometry`, `microtype`).
+
+```
+custom/
+├── main.tex                    # the report draft (edit this)
+├── tda_kanzi_references.bib    # curated references
+├── main.pdf                    # last local render (proof it builds)
+└── figures/                    # all 19 figures as high-res PNG
+```
+
+## LIPIcs version for Overleaf: `overleaf/`
 
 [`overleaf/`](overleaf/) is a self-contained, ready-to-upload folder. The report
 draft is written and compiles cleanly (12 pages, no errors). To share with the

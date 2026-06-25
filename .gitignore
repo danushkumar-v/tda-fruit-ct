@@ -54,6 +54,20 @@ env/
 .ipynb_checkpoints/
 *-checkpoint.ipynb
 
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.vtc
+*.out
+report/**/*.log
+report/**/build.log
+report/**/final.log
+report/**/bibtex.log
+
 # IDE / OS
 .vscode/
 .idea/

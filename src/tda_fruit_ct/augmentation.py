@@ -4,7 +4,7 @@ The transforms here are designed for the fruit-CT TDA pipeline, where each
 volume is later turned into a cubical persistence diagram.  They satisfy two
 goals at once:
 
-* **Same topological class.**  Rotations and flips are rigid (topology is
+* **Same topological class.**  Flips and rotations are rigid (topology is
   invariant under them); the elastic deformation uses a *smooth* displacement
   field with bounded magnitude so it warps geometry without tearing holes or
   merging components.  An augmented apple is therefore a valid member of the
@@ -12,11 +12,14 @@ goals at once:
 
 * **A genuinely different persistence diagram.**  Even though the topology
   *type* is preserved, the birth/death values move, so the vectorised TDA
-  features (persistence images, Betti curves) are new — which is exactly what a
+  features (persistence images, Betti curves) are new, which is exactly what a
   downstream classifier needs.
 
-All transforms are pure NumPy/SciPy and run comfortably on a CPU-only laptop
-(~0.4 s per 64³ volume); no GPU is required.
+The design is a set of small *pure* transforms (each takes the volume and its
+explicit parameters) plus a single orchestrator, :func:`augment_volume`, that
+samples the parameters and records them for reproducibility.  All transforms are
+pure NumPy/SciPy and run comfortably on a CPU-only laptop (~0.4 s per 64^3
+volume); no GPU is required.
 
 The density convention matches the rest of the project: float32 in [0, 1],
 axis order (Z, Y, X), background air = 0.
@@ -26,39 +29,32 @@ from __future__ import annotations
 import numpy as np
 from scipy.ndimage import gaussian_filter, map_coordinates, rotate
 
+_AXIS_PAIRS = [(0, 1), (0, 2), (1, 2)]
+
 
 # ---------------------------------------------------------------------------
-# Individual transforms
+# Pure transforms (deterministic given their parameters)
 # ---------------------------------------------------------------------------
 
-def random_rotation(
-    volume: np.ndarray,
-    rng: np.random.Generator,
-    max_angle: float = 25.0,
-) -> np.ndarray:
-    """Rotate by a random angle about each of the three axis pairs.
+def flip(volume: np.ndarray, axes: list[int]) -> np.ndarray:
+    """Flip along the given axes (rigid, topology-preserving)."""
+    if not axes:
+        return volume.copy()
+    return np.ascontiguousarray(np.flip(volume, axis=axes))
 
-    Sequential rotations about (Z,Y), (Z,X) and (Y,X) approximate an arbitrary
-    3-D rotation.  ``reshape=False`` keeps the output the same shape; the
-    background (cval=0) fills the corners.
+
+def rotate_volume(volume: np.ndarray, angles: list[float]) -> np.ndarray:
+    """Rotate by ``angles`` (degrees) about (Z,Y), (Z,X), (Y,X) in turn.
+
+    Sequential rotations about the three axis pairs approximate an arbitrary 3D
+    rotation.  ``reshape=False`` keeps the shape; the background (cval=0) fills
+    the corners.
     """
     out = volume.astype(np.float32)
-    for axes in [(0, 1), (0, 2), (1, 2)]:
-        angle = float(rng.uniform(-max_angle, max_angle))
-        out = rotate(
-            out, angle, axes=axes, reshape=False, order=1,
-            mode="constant", cval=0.0,
-        )
+    for axes, angle in zip(_AXIS_PAIRS, angles):
+        out = rotate(out, angle, axes=axes, reshape=False, order=1,
+                     mode="constant", cval=0.0)
     return np.clip(out, 0.0, 1.0).astype(np.float32)
-
-
-def random_flip(volume: np.ndarray, rng: np.random.Generator) -> np.ndarray:
-    """Randomly flip along any subset of axes (rigid, topology-preserving)."""
-    out = volume
-    for axis in range(volume.ndim):
-        if rng.random() < 0.5:
-            out = np.flip(out, axis=axis)
-    return np.ascontiguousarray(out)
 
 
 def elastic_deform(
@@ -70,9 +66,10 @@ def elastic_deform(
     """Smooth random elastic deformation.
 
     A random displacement field is drawn per voxel, low-pass filtered with a
-    Gaussian of width *sigma* (large sigma => smooth, coherent warps) and scaled
-    by *alpha* (max displacement in voxels).  Smoothness + bounded magnitude
-    keep the warp a homeomorphism in practice, so topology is preserved.
+    Gaussian of width *sigma* (large sigma gives smooth, coherent warps) and
+    scaled by *alpha* (max displacement in voxels).  Smoothness plus bounded
+    magnitude keep the warp a homeomorphism in practice, so topology is
+    preserved.
     """
     shape = volume.shape
     disp = [
@@ -87,29 +84,23 @@ def elastic_deform(
     return np.clip(out, 0.0, 1.0).astype(np.float32)
 
 
-def intensity_jitter(
+def intensity(
     volume: np.ndarray,
-    rng: np.random.Generator,
-    gamma_range: tuple[float, float] = (0.8, 1.25),
-    brightness_range: tuple[float, float] = (0.9, 1.1),
-    noise_std: float = 0.01,
+    gamma: float,
+    brightness: float,
+    noise: np.ndarray | float = 0.0,
 ) -> np.ndarray:
-    """Gamma + brightness + additive Gaussian noise.
+    """Apply gamma, brightness, and additive noise, then re-clip to [0, 1].
 
-    Gamma is monotonic so it largely preserves the ordering of sublevel sets;
-    the mild noise mimics CT acquisition variation.  Output is re-clipped to
-    [0, 1].
+    Gamma is monotonic, so it largely preserves the ordering of sublevel sets;
+    *noise* (an array or scalar) mimics CT acquisition variation.
     """
-    gamma = float(rng.uniform(*gamma_range))
-    brightness = float(rng.uniform(*brightness_range))
-    out = np.power(volume.astype(np.float32), gamma) * brightness
-    if noise_std > 0:
-        out = out + rng.normal(0.0, noise_std, size=volume.shape)
+    out = np.power(volume.astype(np.float32), gamma) * brightness + noise
     return np.clip(out, 0.0, 1.0).astype(np.float32)
 
 
 # ---------------------------------------------------------------------------
-# Composite pipeline
+# Orchestrator: sample parameters, apply, and record provenance
 # ---------------------------------------------------------------------------
 
 def augment_volume(
@@ -121,40 +112,31 @@ def augment_volume(
     elastic_sigma: float = 5.0,
     noise_std: float = 0.01,
 ) -> tuple[np.ndarray, dict]:
-    """Apply flip -> rotation -> elastic -> intensity jitter.
+    """Apply flip -> rotation -> elastic -> intensity with sampled parameters.
 
-    Returns the augmented volume and a dict of the parameters actually drawn,
-    so each sample is reproducible / auditable.
+    Returns the augmented volume and a dict of the parameters actually drawn, so
+    every sample is reproducible and auditable.
     """
-    params: dict = {}
-
-    # Flip — record exactly which axes were flipped.
     flip_axes = [ax for ax in range(volume.ndim) if rng.random() < 0.5]
-    out = np.ascontiguousarray(np.flip(volume, axis=flip_axes)) if flip_axes else volume.copy()
-    params["flip_axes"] = flip_axes
-
-    angles = [float(rng.uniform(-max_angle, max_angle)) for _ in range(3)]
-    tmp = out.astype(np.float32)
-    for axes, angle in zip([(0, 1), (0, 2), (1, 2)], angles):
-        tmp = rotate(tmp, angle, axes=axes, reshape=False, order=1,
-                     mode="constant", cval=0.0)
-    out = np.clip(tmp, 0.0, 1.0).astype(np.float32)
-    params["rotation_angles_deg"] = angles
-
-    out = elastic_deform(out, rng, alpha=elastic_alpha, sigma=elastic_sigma)
-    params["elastic_alpha"] = elastic_alpha
-    params["elastic_sigma"] = elastic_sigma
-
+    angles = [float(rng.uniform(-max_angle, max_angle)) for _ in _AXIS_PAIRS]
     gamma = float(rng.uniform(0.8, 1.25))
     brightness = float(rng.uniform(0.9, 1.1))
-    out = np.power(out, gamma) * brightness
-    if noise_std > 0:
-        out = out + rng.normal(0.0, noise_std, size=out.shape)
-    out = np.clip(out, 0.0, 1.0).astype(np.float32)
-    params["gamma"] = gamma
-    params["brightness"] = brightness
-    params["noise_std"] = noise_std
 
+    out = flip(volume, flip_axes)
+    out = rotate_volume(out, angles)
+    out = elastic_deform(out, rng, alpha=elastic_alpha, sigma=elastic_sigma)
+    noise = rng.normal(0.0, noise_std, size=out.shape) if noise_std > 0 else 0.0
+    out = intensity(out, gamma, brightness, noise)
+
+    params = {
+        "flip_axes": flip_axes,
+        "rotation_angles_deg": angles,
+        "elastic_alpha": elastic_alpha,
+        "elastic_sigma": elastic_sigma,
+        "gamma": gamma,
+        "brightness": brightness,
+        "noise_std": noise_std,
+    }
     return out, params
 
 

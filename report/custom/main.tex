@@ -1,0 +1,496 @@
+%% ======================================================================
+%% Custom two-column template for the TDA apple-CT report.
+%% Denser than LIPIcs: reasonable 1.8 cm margins, two columns, 10 pt, which
+%% uses page space efficiently while staying well within the 500-line limit.
+%% Self-contained: compiles on Overleaf with pdfLaTeX (no extra .cls needed).
+%% ======================================================================
+\documentclass[10pt,twocolumn,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}               % load before newtx
+\usepackage{newtxtext,newtxmath}   % Times-like, compact and readable
+\usepackage[a4paper,margin=1.8cm,columnsep=0.7cm]{geometry}
+\usepackage{microtype}             % better justification, fewer rivers of whitespace
+\usepackage{graphicx}
+\graphicspath{{figures/}}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=1.3em}
+\usepackage{titlesec}
+\usepackage{caption}
+\usepackage[section]{placeins}     % flush floats at each section boundary
+\usepackage{dblfloatfix}           % allow full-width figure* at page bottom + fix order
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,allcolors=accent]{hyperref}
+\usepackage{cleveref}
+
+%% Let figures sit near their text instead of piling up on float pages.
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.72}
+\renewcommand{\dbltopfraction}{0.92}
+\renewcommand{\dblfloatpagefraction}{0.72}
+\setcounter{topnumber}{3}
+\setcounter{dbltopnumber}{3}
+\setcounter{totalnumber}{6}
+%% Top-align float-only pages with fixed gaps (kills the odd vertical spreading).
+\makeatletter
+\setlength{\@fptop}{0pt}      \setlength{\@fpsep}{10pt}  \setlength{\@fpbot}{0pt plus 1fil}
+\setlength{\@dblfptop}{0pt}   \setlength{\@dblfpsep}{10pt} \setlength{\@dblfpbot}{0pt plus 1fil}
+\makeatother
+
+\definecolor{accent}{HTML}{1F4E79}
+\definecolor{rule}{HTML}{B8C4D0}
+
+%% Tight, elegant section headings with a thin accent rule under \section.
+\titleformat{\section}{\large\bfseries\color{accent}}{\thesection.}{0.5em}{}[{\color{rule}\titlerule[0.6pt]}]
+\titlespacing*{\section}{0pt}{7pt}{3pt}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.5em}{}
+\titlespacing*{\subsection}{0pt}{5pt}{2pt}
+\titleformat{\paragraph}[runin]{\bfseries}{}{0pt}{}[.]
+\captionsetup{font=small,labelfont={bf,color=accent},labelsep=period,skip=4pt}
+
+%% Trim float whitespace so figures sit close to text.
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{7pt plus 2pt minus 2pt}
+\setlength{\intextsep}{7pt plus 2pt minus 2pt}
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{1.1em}
+
+\title{}
+\date{}
+
+\begin{document}
+
+%% ---- Full-width title block above the two columns ----
+\twocolumn[{%
+  \centering
+  {\LARGE\bfseries\color{accent} Detecting Internal Browning in Kanzi Apples\\[2pt]
+   via Topological Data Analysis\par}
+  \vspace{7pt}
+  {\large Angelo Filiol de Raimond \quad Martijn van Manen \quad Akshay Nair \quad
+   Jord Sch\"{a}fer \quad Danushkumar Venkadesh\par}
+  \vspace{3pt}
+  {\itshape Eindhoven University of Technology, The Netherlands\par}
+  \vspace{11pt}
+  \begin{minipage}{0.86\textwidth}
+    \small
+    \textbf{Abstract.} Internal browning is a physiological disorder affecting
+    Kanzi apples during long-term controlled-atmosphere storage, causing economic
+    losses that are invisible to external inspection. We investigate whether
+    Topological Data Analysis (TDA), specifically persistent homology computed on
+    three-dimensional X-ray computed tomography (CT) volumes via cubical
+    filtrations, can detect and quantify this disorder. We compute $H_0$, $H_1$,
+    and $H_2$ persistence diagrams on each volume and turn them into
+    machine-learning features in two ways: interpretable scalar summaries and
+    persistence images. A central obstacle is that the source data is severely
+    imbalanced, with roughly 91\% of apples showing little or no browning, so we
+    introduce a topology-preserving 3D augmentation scheme that balances the three
+    severity classes. On the balanced data a logistic-regression classifier
+    reaches 0.90 three-class accuracy under leave-one-out evaluation, up from 0.76
+    on the original imbalanced set, and the minority high-browning class recovers
+    from an F1 of 0.00 to roughly 0.85. We also report a leakage-free grouped
+    cross-validation and a dataset-of-origin confound check, both of which temper
+    the headline number and are discussed as limitations.
+    \par\vspace{4pt}
+    \noindent\textbf{Keywords:} persistent homology, cubical filtration, CT
+    imaging, internal browning, apple quality, class imbalance.
+  \end{minipage}
+  \vspace{14pt}
+}]
+
+%% ======================================================================
+\section{Dataset, features, and research questions}
+\label{sec:dataset}
+
+\subsection{Dataset}
+We use the publicly available dataset of Schut, Trull, and
+Couv\'{e}e~\cite{Schut2023}, hosted on Zenodo under a CC-BY~4.0 licence and
+published by the Computational Imaging group at CWI, Amsterdam. It contains
+three-dimensional X-ray CT scans of \textbf{120 Kanzi apples} acquired after
+long-term controlled-atmosphere storage (4\,\textdegree C, 1\,kPa
+O\textsubscript{2}, 1.5\,kPa CO\textsubscript{2}, eight months), with slice
+photographs and visual browning scores in \texttt{browning\_scores.csv}.
+
+\paragraph{Acquisition and format} Scans were taken at a voxel size of about
+130\,\textmu m in all three dimensions~\cite{Schut2024detection} and stored as
+compressed NIfTI files. High intensities correspond to dense flesh and low
+intensities to air pockets or degraded tissue. Before TDA, each volume is
+downsampled to $64^3$ voxels to keep cubical persistence tractable (under
+10\,s per volume), normalised to $[0,1]$, and background-masked at $0.05$.
+
+\paragraph{Labels} Each apple has an ordinal browning score from a destructive
+cross-section assessment after scanning, covering radial, core, senescent, and
+diffuse browning~\cite{Schut2023arxiv}. We map the score onto three severity
+groups, \emph{low}, \emph{medium}, and \emph{high}, a finer task than a binary
+split while keeping the analysis interpretable.
+
+\subsection{Interesting features}
+Internal browning shows up as enclosed low-density regions (cavities, voids, and
+discoloured flesh) embedded in otherwise dense tissue, which is exactly what
+persistent homology over the cubical filtration $f = 1 - \rho$ measures (here
+$\rho$ is the normalised attenuation, so solid flesh enters the filtration
+first). The three homology dimensions each carry a biological meaning. $H_0$
+(connected components) counts separate blobs of dense material; a healthy apple
+is one persistent component, and extra components signal flesh fragmentation.
+$H_1$ (loops and tunnels) captures handle-like structures such as vascular
+bundles, and can grow when channel-like browning connects cavities. $H_2$
+(enclosed cavities) is the most diagnostic: each bar is a void surrounded by
+denser tissue, its persistence scales with cavity size, and its birth reflects
+the density contrast. The viewpoint is invariant to rotation and translation of
+the apple in the scanner and needs no manual segmentation.
+
+\subsection{Research questions}
+\begin{enumerate}
+  \item \textbf{Discriminability.} Do topological descriptors derived from
+  $H_0$, $H_1$, $H_2$ separate apples by browning severity, and does
+  topology-preserving augmentation make that separation learnable?
+  \item \textbf{Dimension relevance.} Which homology dimension contributes most,
+  and does combining all three beat $H_2$ alone?
+  \item \textbf{Severity correlation.} Do the descriptors vary monotonically with
+  the human browning score?
+  \item \textbf{CNN comparison.} Under a matched, leakage-free leave-one-apple-out
+  protocol, how does the interpretable TDA classifier compare to a convolutional
+  network trained on the raw voxels, in accuracy, per-class F1, and
+  interpretability?
+\end{enumerate}
+
+We read the headline numbers against a leakage-free grouped protocol and a
+healthy-versus-browned check on the original un-augmented apples, so the reported
+signal is not an augmentation artefact.
+
+%% ======================================================================
+\section{Related work}
+\label{sec:related}
+\paragraph{Persistent homology for images} Persistent homology extracts
+multiscale structure from images by tracking components, loops, and voids across
+thresholds, producing a compact, vectorisable
+summary~\cite{Edelsbrunner2010,Zomorodian2005}. Vectorisations such as
+persistence images~\cite{Adams2017} and landscapes~\cite{VerHoef2023} make these
+summaries compatible with standard machine learning; Ver Hoef et
+al.~\cite{VerHoef2023} classify mesoscale cloud patterns from satellite imagery
+this way.
+
+\paragraph{TDA in medical imaging} Vandaele et al.~\cite{Vandaele2023} show that
+topological features complement radiomic features for lung-tumour histology
+prediction from thoracic CT, a setting structurally close to ours where the
+signal of interest is an intensity anomaly inside a denser background.
+
+\paragraph{CT-based browning detection} Schut et al.~\cite{Schut2024detection}
+detect internal browning from a single CT slice by measuring the area fraction of
+low-intensity voids after thresholding. This works well but relies on a manually
+tuned grey level and discards the global structure of the void distribution. We
+replace that scalar with a multidimensional topological descriptor that captures
+the number, size, and organisation of cavities at once. To our knowledge no prior
+work applies persistent homology to 3D fruit CT for quality assessment. We
+address that gap and, as a secondary contribution, set the topological classifier
+against a preliminary neural baseline on the raw voxels.
+
+%% ======================================================================
+\section{TDA technique}
+\label{sec:tda}
+Our method turns each CT volume into a small set of topological features and
+classifies browning severity from them. \Cref{fig:pipeline} shows the full flow.
+
+\begin{figure*}[tbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig_pipeline_flow.png}
+  \caption{The topological pipeline. A CT volume becomes a cubical sublevel
+  filtration, persistent homology yields $H_0$, $H_1$, $H_2$ diagrams, each
+  diagram is vectorised as a persistence image and as scalar summaries, and a
+  logistic-regression classifier is evaluated with leakage-free grouped
+  cross-validation. A separate branch relates features to the browning score.}
+  \label{fig:pipeline}
+\end{figure*}
+
+\paragraph{Cubical filtration} We build the filtration directly on the voxel
+grid, avoiding any meshing or segmentation. With normalised attenuation
+$\rho\in[0,1]$ we set $f = 1-\rho$ and compute sublevel sets: dense flesh enters
+first and low-density voids later, so the growing complex fills the solid fruit
+and then encloses internal cavities, exactly the order needed to read browning
+voids off the $H_2$ diagram. We use the cubical complex in GUDHI~\cite{gudhi},
+the standard efficient construction for image data~\cite{Wagner2011}.
+
+\paragraph{Persistence diagrams} For each volume we extract intervals in
+dimensions 0, 1, 2 over $\mathbb{Z}/2$. \Cref{fig:pds} shows representative
+diagrams per group: the diagrams are dense, as is typical for noisy CT, but the
+points far from the diagonal are the persistent, meaningful features.
+
+\begin{figure*}[tbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig_data_persistence_diagrams.png}
+  \caption{Persistence diagrams for a representative low, medium, and high apple
+  under the cubical sublevel filtration. Points far from the diagonal are the
+  persistent, structurally meaningful features.}
+  \label{fig:pds}
+\end{figure*}
+
+\paragraph{Vectorisation} A diagram is a multiset of points and cannot be fed to
+a classifier directly, so we vectorise it two ways. \emph{Scalar summaries} per
+dimension: feature count, persistent count (lifetime at least $0.05$), mean,
+maximum, and total lifetime, and the Betti number at a fixed threshold. These are
+interpretable. \emph{Persistence images}~\cite{Adams2017} for $H_1$ and $H_2$ on
+an $8\times8$ grid (bandwidth $0.1$, range $[0,1]^2$), with the grid fixed across
+volumes so each cell always means the same thing and the classifier can learn a
+spatial weight map.
+
+%% ======================================================================
+\section{Implementation}
+\label{sec:impl}
+Every volume is downsampled to $64^3$, normalised, and background-masked. At this
+resolution a full $H_0/H_1/H_2$ computation takes a few seconds per volume, which
+keeps the study reproducible on a laptop.\footnote{Code, the augmentation
+pipeline, and the analysis scripts: \url{https://github.com/danushkumar-v/tda-fruit-ct}
+(private repository, access on request).} All persistence uses GUDHI; the
+classifier and metrics use scikit-learn.
+
+\paragraph{The imbalance problem} The data is strongly skewed toward healthy
+fruit. \Cref{fig:balance} shows that of 120 apples, 109 are low and only 8 and 3
+are medium and high; \Cref{fig:scores} shows the same from the score side. With
+this distribution a classifier can score high simply by always predicting low, so
+it never learns the cases we care about.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\linewidth]{fig_data_class_balance.png}
+  \caption{Class counts before and after augmentation: a severe imbalance becomes
+  three balanced groups.}
+  \label{fig:balance}
+\end{figure}
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\linewidth]{fig_data_score_distribution.png}
+  \caption{Browning-score distribution in the original 120 apples, with a long,
+  thin tail of higher scores.}
+  \label{fig:scores}
+\end{figure}
+
+\paragraph{Topology-preserving augmentation} We balance the groups by generating
+volumes with transforms that change geometry without changing the
+connected-component and cavity structure the features measure: random axis flips,
+rotations up to $\pm25^\circ$, an elastic deformation ($\alpha=4$, $\sigma=5$),
+and an intensity jitter (gamma $0.8$ to $1.25$, brightness $0.9$ to $1.1$, plus
+light noise). \Cref{fig:aug} shows one high apple and several augmented copies:
+the internal voids move and deform but persist. After augmentation the groups are
+balanced at 109, 101, and 106 volumes (316 total; \cref{fig:balance},
+\cref{fig:composition}).
+
+\begin{figure*}[tbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig_data_augmentation.png}
+  \caption{An original high-browning apple (left) and topology-preserving
+  augmented copies. Flips, rotations, elastic deformation, and intensity jitter
+  vary appearance while preserving the internal void structure.}
+  \label{fig:aug}
+\end{figure*}
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\linewidth]{fig_data_composition.png}
+  \caption{Provenance of the balanced 316-volume set.}
+  \label{fig:composition}
+\end{figure}
+
+\begin{figure*}[tbp]
+  \centering
+  \includegraphics[width=0.92\textwidth]{fig_data_3d_gallery.png}\\[2pt]
+  \includegraphics[width=\textwidth]{fig_data_slice_montage.png}
+  \caption{Top: representative 3D CT surfaces per group. Bottom: axial slices
+  through one apple of each group; cavities and the core appear as darker regions
+  inside the bright flesh.}
+  \label{fig:volumes}
+\end{figure*}
+
+\paragraph{Classifier and evaluation} On the features we train a
+logistic-regression classifier (median imputation, standardisation, balanced
+class weights). We report two protocols. The first is ordinary leave-one-out over
+the volumes. The second, our honest estimate, is a grouped leave-one-apple-out
+scheme: all augmented copies of one physical apple share a group key, and each
+fold leaves out an entire apple, so no augmented copy of a test apple appears in
+training. The gap between the two is itself a finding.
+
+%% ======================================================================
+\section{Results and analysis}
+\label{sec:results}
+
+\subsection{Discriminability and augmentation (RQ1)}
+\Cref{fig:acc} compares three-class accuracy across the original imbalanced set,
+the balanced augmented set, and the augmented set under grouped CV. On the
+original data the classifier scores $0.758$, below the $0.908$ of always
+predicting low: with balanced weights it sacrifices raw accuracy to chase the
+minority groups but has too few examples to succeed. After augmentation
+leave-one-out accuracy rises to $0.902$.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\linewidth]{fig_perf_accuracy_comparison.png}
+  \caption{Three-class accuracy across the three experiments with the
+  majority-class baseline. Augmentation lifts accuracy from $0.758$ to $0.902$;
+  grouped CV gives a lower, leakage-free estimate.}
+  \label{fig:acc}
+\end{figure}
+
+The confusion matrices in \cref{fig:cm} show where the gain comes from: on the
+original data the high group is never predicted (recall $0$), while after
+augmentation per-group recall is $1.00$, $0.86$, and $0.84$. \Cref{fig:f1} and
+\cref{fig:f1d} tell the same story through per-class metrics, with the high group
+moving from F1 $0.00$ to about $0.85$.
+
+\begin{figure*}[tbp]
+  \centering
+  \includegraphics[width=0.86\textwidth]{fig_perf_confusion.png}
+  \caption{Row-normalised confusion matrices. The original model collapses onto
+  the low group; the augmented model recovers medium and high.}
+  \label{fig:cm}
+\end{figure*}
+
+\begin{figure*}[tbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig_perf_per_class_f1.png}
+  \caption{Per-class precision, recall, and F1 before and after augmentation.}
+  \label{fig:f1}
+\end{figure*}
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\linewidth]{fig_perf_f1_improvement.png}
+  \caption{Per-class F1 lift from augmentation.}
+  \label{fig:f1d}
+\end{figure}
+
+\subsection{Which topology matters, and severity correlation (RQ2, RQ3)}
+\Cref{fig:corr} ranks features by Spearman correlation with the browning score.
+Every strong association is negative, the strongest being $H_0$ and $H_1$ counts
+and total lifetimes (for example $H_0$ feature count at $\rho\approx-0.78$, all
+$p<10^{-40}$). As browning increases, the downsampled volume yields fewer and
+shorter-lived features, consistent with flesh breaking down into a less
+structured mass. \Cref{fig:imp} ranks features by logistic-regression coefficient
+magnitude and agrees: $H_0$ and $H_1$ count and lifetime features dominate, with
+$H_2$ and the persistence-image components adding signal. At $64^3$ the
+lower-dimensional features do most of the work, which is a reason to revisit the
+resolution (\cref{sec:concl}).
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\linewidth]{fig_perf_feature_correlation.png}
+  \caption{Strongest topology-browning correlations (all $p<10^{-40}$).}
+  \label{fig:corr}
+\end{figure}
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\linewidth]{fig_perf_feature_importance.png}
+  \caption{Strongest logistic-regression drivers across browning classes.}
+  \label{fig:imp}
+\end{figure}
+
+\subsection{Interpretability}
+Because the classifier reads topological features rather than voxels, a standard
+neural Grad-CAM does not apply. The closest equivalent is to paint the learned
+class weights back onto the persistence-image grid. \Cref{fig:cam} shows these
+class-activation maps for $H_1$ and $H_2$: the low class is largely neutral while
+medium and high have strong structured patterns. \Cref{fig:samp} walks through one
+high apple, and \cref{fig:overlay} brings the explanation into voxel space by
+highlighting the internal low-density regions the $H_2$ features measure.
+
+\begin{figure*}[tbp]
+  \centering
+  \includegraphics[width=0.92\textwidth]{fig_gradcam_pi_activation.png}
+  \caption{Grad-CAM-equivalent persistence-image activation maps. Red cells push
+  a sample toward the labelled class, blue cells push it away.}
+  \label{fig:cam}
+\end{figure*}
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\linewidth]{fig_gradcam_sample_contrib.png}
+  \caption{Per-sample explanation: persistence image, class weights, and the
+  resulting contribution map for one high apple.}
+  \label{fig:samp}
+\end{figure}
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\linewidth]{fig_gradcam_3d_overlay.png}
+  \caption{Voxel-space view: CT surface with internal low-density regions in red,
+  one correctly classified apple per group.}
+  \label{fig:overlay}
+\end{figure}
+
+\subsection{Robustness and limitations}
+The $0.902$ figure should be read with care. Under grouped leave-one-apple-out,
+where augmented copies of one apple cannot straddle the split, accuracy falls to
+$0.563$ (\cref{fig:cmg}); the gap measures how much the ordinary protocol benefits
+from near-copies of a test apple in training, so we treat $0.563$ as the honest
+lower bound. \Cref{fig:confound} adds a second check: using the same features a
+classifier predicts the dataset of origin with accuracy $1.000$ against a $0.655$
+baseline, so part of the apparent signal may reflect data source rather than
+browning. To rule that out, a healthy-versus-browned test on the original
+un-augmented apples (score 1 to 2, $n=93$, against score $\ge3$, $n=27$) using only
+the six scalar summaries separates the groups with an AUC of about $0.83$ to
+$0.86$, stable across severity cutoffs. No augmented data enters this test, so the
+signal is genuine. Other limitations are the aggressive $64^3$ downsampling, which
+limits sensitivity to small $H_2$ cavities, and the single-copy augmentation of the
+low group.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=0.82\linewidth]{fig_perf_confusion_grouped.png}
+  \caption{Grouped leave-one-apple-out confusion matrix (honest estimate).}
+  \label{fig:cmg}
+\end{figure}
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\linewidth]{fig_perf_confound.png}
+  \caption{Dataset-of-origin confound check.}
+  \label{fig:confound}
+\end{figure}
+
+\subsection{Comparison with a CNN baseline (RQ4)}
+To place the topological model in context we trained a convolutional network on the
+raw $64^3$ voxels. On the original un-augmented apples under grouped CV it reaches
+$0.908$ accuracy, but that equals the majority baseline: it predicts \emph{low}
+everywhere, so medium and high get an F1 of $0.00$ and the macro-F1 is only $0.317$.
+This is the same collapse the topological model showed before augmentation. The
+fair comparison is on the balanced data under the same leave-one-apple-out folds:
+there the CNN reaches $0.657$ accuracy and a macro-F1 of $0.641$ (per-class F1
+$0.95$, $0.40$, $0.57$), against the topological pipeline's $0.563$. The two are
+close, with the CNN holding a modest edge on raw accuracy. What separates them is
+interpretability: the topological model reaches comparable performance from a few
+structurally meaningful features that read directly as cavities and flesh
+fragmentation, where the CNN gives accuracy but no such account. The choice is the
+familiar trade-off between predictive power and an explanation an expert can audit.
+
+%% ======================================================================
+\section{Conclusions and future work}
+\label{sec:concl}
+Topological features from cubical persistent homology can indicate internal
+browning in Kanzi apples from 3D CT. The main obstacle was class imbalance, which
+we addressed with topology-preserving 3D augmentation; on the balanced data a
+simple, interpretable classifier separated the three severity groups at $0.902$
+leave-one-out accuracy and recovered the minority high group from F1 $0.00$ to
+about $0.85$. The features correlate strongly and monotonically with the browning
+score (RQ3), and the lower-dimensional $H_0$ and $H_1$ features carry most of the
+signal at this resolution (RQ2). At the same time, the grouped cross-validation
+and the origin confound show the headline overstates generalisation to unseen
+apples, so we report the honest $0.563$ alongside it. A healthy-versus-browned test
+on the original un-augmented apples (AUC about $0.83$ to $0.86$) confirms the signal
+is genuine. Against a CNN on the same leakage-free folds the two are close, the CNN
+at $0.657$ accuracy and the topological model at $0.563$ (RQ4), with the
+topological pipeline trading a little accuracy for features an expert can read.
+Future work follows from these limitations: higher resolution to recover $H_2$
+sensitivity, a more varied low-group augmentation, and validation on physically
+distinct apples to remove the origin
+confound.
+
+\FloatBarrier
+{\small
+\bibliographystyle{plainnat}
+\bibliography{tda_kanzi_references}}
+
+\end{document}
