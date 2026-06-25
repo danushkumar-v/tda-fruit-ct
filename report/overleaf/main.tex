@@ -2,7 +2,7 @@
 
 \bibliographystyle{plainurl}
 
-\title{Detecting Internal Browning in Kanzi Apples via Topological Data Analysis: A Comparison with Convolutional Neural Networks}
+\title{Detecting Internal Browning in Kanzi Apples via Topological Data Analysis}
 
 \author{Angelo Filiol de Raimond}{Eindhoven University of Technology, The Netherlands}{}{}{}
 
@@ -22,7 +22,7 @@
 \ccsdesc[300]{Computing methodologies~Image processing}
 \ccsdesc[100]{Applied computing~Agriculture}
 
-\keywords{Topological Data Analysis, Persistent Homology, CT Imaging, Internal Browning, Apple Quality, Cubical Filtration, Convolutional Neural Networks}
+\keywords{Topological Data Analysis, Persistent Homology, CT Imaging, Internal Browning, Apple Quality, Cubical Filtration, Class Imbalance}
 
 \acknowledgements{We thank the TU/e course staff for their guidance throughout this project.}
 
@@ -46,6 +46,19 @@
 \graphicspath{{figures/}}
 \usepackage{placeins} % \FloatBarrier: keep figures within their section
 
+%% Let figures sit near their text and top-align float-only pages so there are
+%% no odd vertical gaps between stacked figures at the end.
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.72}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{6}
+\makeatletter
+\setlength{\@fptop}{0pt}\setlength{\@fpsep}{10pt}\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
+\raggedbottom % don't stretch short pages; keeps spacing natural
+
 \begin{document}
 
 \maketitle
@@ -67,9 +80,11 @@ leave-one-out evaluation, up from 0.76 on the original imbalanced set, and the
 minority high-browning class recovers from an F1 of 0.00 to roughly 0.85. We
 also report a leakage-free grouped cross-validation and a dataset-of-origin
 confound check, both of which temper the headline number and are discussed as
-limitations. We outline a planned comparison against a convolutional neural
-network (CNN) baseline trained on raw voxels, framing the trade-off between
-interpretability and predictive accuracy.
+limitations. For context we include a preliminary convolutional neural network
+trained on raw voxels, which reaches high overall accuracy but collapses onto
+the majority class. That failure mirrors what we see before augmentation and
+underlines the value of features with direct structural meaning when the
+affected apples are few.
 \end{abstract}
 
 %% =======================================================================
@@ -153,20 +168,26 @@ Our study addresses the following questions:
 \begin{enumerate}
     \item \textbf{Discriminability.} Do topological descriptors (persistence
     images and scalar summaries) derived from $H_0$, $H_1$, and $H_2$ diagrams
-    carry sufficient information to separate Kanzi apples by browning severity?
+    carry enough information to separate Kanzi apples by browning severity, and
+    does balancing the classes through topology-preserving augmentation make that
+    separation learnable?
 
     \item \textbf{Homology dimension relevance.} Which homology dimension
-    contributes most to classification accuracy, and does combining all three
-    dimensions improve performance over using $H_2$ alone?
+    contributes most to classification, and does combining all three dimensions
+    improve performance over using $H_2$ alone?
 
-    \item \textbf{Comparison with CNN baseline.} How does a TDA-based classifier
-    compare to a convolutional neural network trained directly on 3D CT volumes,
-    in terms of accuracy, interpretability, and data efficiency?
-
-    \item \textbf{Correlation with browning severity.} Beyond classification,
-    can TDA descriptors track the \emph{degree} of browning, and does the
+    \item \textbf{Correlation with browning severity.} Beyond a discrete label,
+    do the descriptors track the \emph{degree} of browning, that is, does the
     topological signal vary monotonically with the human-assigned browning score?
+
+    \item \textbf{Honest generalisation.} How much of the measured accuracy
+    survives a leakage-free evaluation that never lets an augmented copy of a test
+    apple appear in training, and what does the remaining signal tell us about
+    generalisation to unseen fruit?
 \end{enumerate}
+
+A convolutional baseline trained directly on the voxels is reported alongside
+these questions in \Cref{sec:results} for context, not as a matched comparison.
 
 %% =======================================================================
 \section{Related Work}
@@ -208,8 +229,9 @@ spatial organisation of cavities simultaneously.
 
 \paragraph*{Gaps.}
 To our knowledge, no prior work applies persistent homology to 3D CT volumes of
-fruit for quality assessment, nor directly compares TDA-based classifiers to CNN
-baselines on such data. The present study addresses both gaps.
+fruit for quality assessment. The present study addresses that gap and, as a
+secondary contribution, sets the topological classifier against a preliminary
+neural baseline trained on the raw voxels.
 
 %% =======================================================================
 \section{TDA Technique}
@@ -285,7 +307,9 @@ description and a richer machine-readable one.
 Every volume is downsampled to $64^3$, normalised to $[0,1]$, and
 background-masked, as described in \Cref{sec:dataset}. At this resolution a full
 $H_0$, $H_1$, $H_2$ computation takes a few seconds per volume, which makes the
-study reproducible on a laptop.
+study reproducible on a laptop.\footnote{Code, the augmentation pipeline, and the
+analysis scripts are available at \url{https://github.com/danushkumar-v/tda-fruit-ct}
+(private repository, access granted on request).}
 
 \paragraph*{The class-imbalance problem.}
 The original dataset is strongly skewed toward healthy fruit.
@@ -426,7 +450,7 @@ moves from an F1 of $0.00$ to roughly $0.85$.
   \end{minipage}
 \end{figure}
 
-\subsection{Which Topology Matters (RQ2 and RQ4)}
+\subsection{Which Topology Matters, and Severity Correlation (RQ2 and RQ3)}
 
 \Cref{fig:corr} ranks the topological features by their Spearman correlation with
 the browning score. Every strong association is negative, and the strongest are
@@ -498,15 +522,16 @@ is the structure the $H_2$ features measure.
   \label{fig:overlay}
 \end{figure}
 
-\FloatBarrier
-\subsection{Robustness and Limitations}
+\subsection{Honest Generalisation and Limitations (RQ4)}
 
 The $0.902$ figure should be read with care. Under the grouped leave-one-apple-out
 protocol, where augmented copies of one apple cannot straddle the train and test
 split, accuracy falls to $0.563$ (\Cref{fig:cmg}). The gap between $0.902$ and
 $0.563$ measures how much the ordinary protocol benefits from having near-copies of
 a test apple in training. We therefore treat $0.563$ as the honest lower bound on
-generalisation to unseen physical apples.
+generalisation to unseen physical apples, which is the direct answer to RQ4: the
+topological signal is real but considerably smaller than the headline once the
+leakage is removed.
 
 A second check is shown in \Cref{fig:confound}. Using exactly the same features,
 a classifier can predict the \emph{dataset of origin} (original versus augmented
@@ -534,23 +559,29 @@ varied than the medium and high augmentations.
   \end{minipage}
 \end{figure}
 
-\FloatBarrier
-\subsection{Comparison with a CNN Baseline (RQ3)}
+\subsection{A Neural Baseline for Context}
 
-% TODO (team): add the CNN baseline results here once the model is trained.
-% Suggested content: architecture, training setup, accuracy and per-class F1 on
-% the same grouped split, and a side-by-side table against the TDA classifier,
-% with a short discussion of interpretability and data efficiency.
-The comparison against a convolutional neural network trained directly on the
-$64^3$ voxel volumes is in progress. The plan is to evaluate the CNN on the same
-grouped leave-one-apple-out split used here, so that the two approaches are
-measured on identical folds, and to contrast them not only on accuracy and
-per-class F1 but also on interpretability and data efficiency. We expect the CNN
-to be competitive on raw accuracy given enough augmented data, while the TDA
-pipeline offers features with direct structural meaning and far fewer parameters.
-This subsection will be completed once the baseline has been trained.
+As a point of reference we trained a convolutional neural network directly on the
+$64^3$ voxel volumes. On a held-out split of the original, un-augmented apples it
+reaches an overall accuracy of $0.87$, but that number is misleading: the network
+predicts \emph{low} for every test apple, so the medium and high groups each
+receive an F1 of $0.00$ and the macro-averaged F1 is only $0.31$. This is the same
+majority-class collapse that the topological classifier showed before
+augmentation, and it persists here because a raw-voxel network given so few
+affected examples has no reason to predict anything but the common class.
+
+We report this as context rather than a matched comparison. The baseline was
+evaluated on the original imbalanced split, not the grouped
+leave-one-apple-out protocol, and its architecture and training were not tuned, so
+the two numbers are not directly comparable. A protocol-matched comparison, with a
+CNN trained on the balanced data and evaluated on identical folds, is left to
+future work. The contrast still makes the report's central point: the topological
+pipeline stays trainable from a handful of affected apples and yields features with
+direct structural meaning, where the raw-voxel model simply defaults to the
+majority.
 
 %% =======================================================================
+\FloatBarrier
 \section{Conclusions and Future Work}
 \label{sec:conclusions}
 %% =======================================================================
@@ -561,19 +592,23 @@ obstacle was a strong class imbalance, which we addressed with a
 topology-preserving 3D augmentation scheme. On the balanced data a simple,
 interpretable logistic-regression classifier separated the three severity groups
 with $0.902$ leave-one-out accuracy and recovered the minority high group from an
-F1 of $0.00$ to roughly $0.85$. The topological features correlate strongly and
-monotonically with the browning score, which answers the severity question (RQ4)
-in the affirmative, and the lower-dimensional $H_0$ and $H_1$ features carry most
-of the discriminative signal at this resolution (RQ2).
+F1 of $0.00$ to roughly $0.85$ (RQ1). The lower-dimensional $H_0$ and $H_1$
+features carry most of the discriminative signal at this resolution (RQ2), and the
+topological features correlate strongly and monotonically with the browning score,
+which answers the severity question (RQ3) in the affirmative.
 
 At the same time, the grouped cross-validation and the dataset-of-origin confound
 check show that the headline accuracy overstates generalisation to genuinely
-unseen apples, and we report the honest $0.563$ figure alongside it. Future work
-follows directly from these limitations: train the CNN baseline to complete the
-comparison in RQ3, run the pipeline at a higher resolution to recover $H_2$
-sensitivity to small cavities, diversify the low-group augmentation, and validate
-on physically distinct apples or an external dataset to remove the origin
-confound.
+unseen apples. We report the honest $0.563$ figure alongside it as the answer to
+RQ4: the signal is real but smaller than the headline once leakage is removed. A
+preliminary raw-voxel CNN, by contrast, collapsed onto the majority class, which
+shows how much the topological features and the augmentation contribute when
+affected apples are scarce. Future work follows directly from these limitations:
+a protocol-matched comparison with a CNN trained on the balanced data and
+evaluated on the grouped split, running the pipeline at a higher resolution to
+recover $H_2$ sensitivity to small cavities, diversifying the low-group
+augmentation, and validating on physically distinct apples or an external dataset
+to remove the origin confound.
 
 %% =======================================================================
 \clearpage % flush any remaining figures so none land among the references
