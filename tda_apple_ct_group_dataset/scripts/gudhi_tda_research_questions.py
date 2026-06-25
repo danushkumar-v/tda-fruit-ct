@@ -17,6 +17,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import time
 import warnings
 from pathlib import Path
 
@@ -660,6 +661,7 @@ def main() -> None:
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
 
+    t_start = time.perf_counter()
     features = extract_features(args)
     features.to_csv(out_dir / "q3_topology_features.csv", index=False)
 
@@ -690,6 +692,9 @@ def main() -> None:
     with open(out_dir / "q3_ripeness_summary.md", "w", encoding="utf-8") as handle:
         handle.write("\n".join(report_lines))
 
+    total_seconds = time.perf_counter() - t_start
+    m, sec = divmod(int(total_seconds), 60)
+    print(f"\nTotal runtime: {m}m {sec:02d}s")
     print(f"Saved Q3 ripeness outputs to: {out_dir}")
 
 

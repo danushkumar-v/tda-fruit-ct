@@ -1,0 +1,3605 @@
+[
+  {
+    "selected_id": "apple_102_medium_score_4_aug01",
+    "source_id": "apple_102_medium_score_4",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      -11.91537880682279,
+      -9.045147079290123,
+      -19.09543835166786
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0479722497868575,
+    "brightness": 1.0837239218156385,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_040_medium_score_4_aug01",
+    "source_id": "apple_040_medium_score_4",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      18.533241763304417,
+      1.408787932441168,
+      24.62472871588021
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8816455700025227,
+    "brightness": 1.0679577918962457,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_052_medium_score_4_aug01",
+    "source_id": "apple_052_medium_score_4",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      -18.567082195854738,
+      -7.531144172373423,
+      -17.352561011864715
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8080136696833807,
+    "brightness": 0.9274198600223622,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_053_medium_score_4_aug01",
+    "source_id": "apple_053_medium_score_4",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      -9.707746429356174,
+      2.585500622895559,
+      19.719563231000734
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.922891723556403,
+    "brightness": 0.923781208858247,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_094_medium_score_4_aug01",
+    "source_id": "apple_094_medium_score_4",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      -0.8527136258022701,
+      12.149087661295788,
+      10.783790241626718
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.220331386567912,
+    "brightness": 0.914223895467731,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_096_medium_score_4_aug01",
+    "source_id": "apple_096_medium_score_4",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      12.256959485047602,
+      2.408659439957045,
+      -21.53109230103205
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9780267038105036,
+    "brightness": 0.9163538223815341,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_067_medium_score_5_aug01",
+    "source_id": "apple_067_medium_score_5",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -1.436897384830825,
+      -11.872100181973233,
+      -20.804552308487253
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8308537845368242,
+    "brightness": 1.0395202822995864,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_028_medium_score_6_aug01",
+    "source_id": "apple_028_medium_score_6",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      19.990335803961038,
+      3.6218122065501888,
+      4.0893469331213055
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8482962981113511,
+    "brightness": 0.9161443501410694,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_102_medium_score_4_aug02",
+    "source_id": "apple_102_medium_score_4",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      3.8021341329102327,
+      19.853796164854245,
+      19.256816398423247
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9116145317357818,
+    "brightness": 0.9759257738013345,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_040_medium_score_4_aug02",
+    "source_id": "apple_040_medium_score_4",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      -23.674785245232048,
+      0.7630734783314992,
+      -21.354451028521222
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1235687121504103,
+    "brightness": 0.9783953445244642,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_052_medium_score_4_aug02",
+    "source_id": "apple_052_medium_score_4",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -4.762466058350995,
+      11.360003853918904,
+      -17.81741727691744
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8734504500397035,
+    "brightness": 1.0441290185171308,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_053_medium_score_4_aug02",
+    "source_id": "apple_053_medium_score_4",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      -16.97799954626921,
+      -20.99396591952505,
+      15.206171964359456
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9168222734359677,
+    "brightness": 1.0035870630591146,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_094_medium_score_4_aug02",
+    "source_id": "apple_094_medium_score_4",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      3.3592586532498707,
+      13.421176148503363,
+      17.355423218805925
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0687836613459647,
+    "brightness": 0.9139882150212006,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_096_medium_score_4_aug02",
+    "source_id": "apple_096_medium_score_4",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      6.308166292409208,
+      4.581597896290475,
+      -18.7075592686693
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9996218292723389,
+    "brightness": 1.0909302438233675,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_067_medium_score_5_aug02",
+    "source_id": "apple_067_medium_score_5",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      11.828636216149782,
+      -14.725976269710506,
+      -0.24998276277490916
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.2449674535597541,
+    "brightness": 0.9124927466621234,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_028_medium_score_6_aug02",
+    "source_id": "apple_028_medium_score_6",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      5.381577935527957,
+      16.71816908423365,
+      -9.086524039716226
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1721969938903654,
+    "brightness": 1.0526245970170998,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_102_medium_score_4_aug03",
+    "source_id": "apple_102_medium_score_4",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      3.8526459501522403,
+      24.377781760791947,
+      -18.41543190442256
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8484862267839677,
+    "brightness": 0.9719201504184282,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_040_medium_score_4_aug03",
+    "source_id": "apple_040_medium_score_4",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      23.47747885189699,
+      -14.692435267916116,
+      5.726625412821839
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9776224103328222,
+    "brightness": 1.008055577784984,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_052_medium_score_4_aug03",
+    "source_id": "apple_052_medium_score_4",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      16.105455656747836,
+      -20.982162115519397,
+      -7.549714580049351
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8602118406571267,
+    "brightness": 0.9684243365230123,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_053_medium_score_4_aug03",
+    "source_id": "apple_053_medium_score_4",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      1.2556596458154807,
+      -24.478396809184506,
+      -17.994712234945037
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.903144390574611,
+    "brightness": 1.0678444830949565,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_094_medium_score_4_aug03",
+    "source_id": "apple_094_medium_score_4",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      6.06492080980129,
+      8.523255343766785,
+      -17.128309442057073
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8116367273919882,
+    "brightness": 1.078172175734694,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_096_medium_score_4_aug03",
+    "source_id": "apple_096_medium_score_4",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      19.67117430806818,
+      -9.83787929202322,
+      7.344267493756064
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9954061647747373,
+    "brightness": 1.0394103962808054,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_067_medium_score_5_aug03",
+    "source_id": "apple_067_medium_score_5",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      23.047523175768184,
+      14.103972446742034,
+      18.242135308737097
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8238601868735584,
+    "brightness": 1.0831689552610624,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_028_medium_score_6_aug03",
+    "source_id": "apple_028_medium_score_6",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      -3.2934908996720687,
+      4.512082547618974,
+      -4.051282743525629
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.919530529098114,
+    "brightness": 1.0520317491002074,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_102_medium_score_4_aug04",
+    "source_id": "apple_102_medium_score_4",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      7.286830735782644,
+      22.70844882249355,
+      -5.07961925890325
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8588157581338649,
+    "brightness": 0.9171021936589894,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_040_medium_score_4_aug04",
+    "source_id": "apple_040_medium_score_4",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      -12.46528534074391,
+      -13.144168793380567,
+      24.200150213717755
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9463270806869832,
+    "brightness": 1.061758826968195,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_052_medium_score_4_aug04",
+    "source_id": "apple_052_medium_score_4",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      -22.56888543426081,
+      18.500343902240168,
+      5.586598572488128
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.022613950770157,
+    "brightness": 1.0717383693821292,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_053_medium_score_4_aug04",
+    "source_id": "apple_053_medium_score_4",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      18.866058371503627,
+      -9.014389821383684,
+      -11.934262548987618
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1912714673906355,
+    "brightness": 0.9408077337462777,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_094_medium_score_4_aug04",
+    "source_id": "apple_094_medium_score_4",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      20.492245824030483,
+      4.544374045662302,
+      21.11346471168219
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.087359504345657,
+    "brightness": 1.0599818395375808,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_096_medium_score_4_aug04",
+    "source_id": "apple_096_medium_score_4",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      -8.558694725840333,
+      18.666633450444543,
+      -8.021159317860793
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8140166264046822,
+    "brightness": 1.054476028631939,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_067_medium_score_5_aug04",
+    "source_id": "apple_067_medium_score_5",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      9.638311368702993,
+      -4.899042983831155,
+      14.882909283687944
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9933877601349298,
+    "brightness": 0.9142065546151426,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_028_medium_score_6_aug04",
+    "source_id": "apple_028_medium_score_6",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      1.4105276058219474,
+      -19.869361515545148,
+      9.219689562480134
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1100196620486518,
+    "brightness": 1.0971745086141413,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_102_medium_score_4_aug05",
+    "source_id": "apple_102_medium_score_4",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      -3.3704868333887426,
+      1.604367203194478,
+      -4.652679927565746
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9868103200208884,
+    "brightness": 0.9021027248576347,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_040_medium_score_4_aug05",
+    "source_id": "apple_040_medium_score_4",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      -6.343438885856063,
+      20.56824387473946,
+      7.876794912352366
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8561725390668171,
+    "brightness": 1.0422484457070882,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_052_medium_score_4_aug05",
+    "source_id": "apple_052_medium_score_4",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      -16.060169574613287,
+      15.42658807067344,
+      1.3251539620790744
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0047879519908334,
+    "brightness": 1.0730217568129872,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_053_medium_score_4_aug05",
+    "source_id": "apple_053_medium_score_4",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      10.798977859290929,
+      -17.381478793351295,
+      -1.4765402606378615
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.2474152054580134,
+    "brightness": 1.0897587674144003,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_094_medium_score_4_aug05",
+    "source_id": "apple_094_medium_score_4",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      14.675323036894845,
+      7.278740187634256,
+      -10.805768657476827
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9254992304816368,
+    "brightness": 1.0524834231884252,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_096_medium_score_4_aug05",
+    "source_id": "apple_096_medium_score_4",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      17.815288045032375,
+      -1.4593934861699687,
+      -16.773203902415595
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.206957248842853,
+    "brightness": 0.9102839857444319,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_067_medium_score_5_aug05",
+    "source_id": "apple_067_medium_score_5",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      -5.025502510847819,
+      8.68077283015083,
+      -7.725966839996101
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.174418561634371,
+    "brightness": 1.007372975211596,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_028_medium_score_6_aug05",
+    "source_id": "apple_028_medium_score_6",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      19.309145233666044,
+      -0.5174794369045834,
+      -7.442024855668993
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8427016967496852,
+    "brightness": 0.9810035905913412,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_102_medium_score_4_aug06",
+    "source_id": "apple_102_medium_score_4",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      12.940385457484197,
+      10.192633896285791,
+      24.372884808038812
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9821184496065253,
+    "brightness": 0.9190539272478941,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_040_medium_score_4_aug06",
+    "source_id": "apple_040_medium_score_4",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      15.815845458573882,
+      17.008489405693602,
+      2.184400383994994
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1548262205496305,
+    "brightness": 1.012153529125843,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_052_medium_score_4_aug06",
+    "source_id": "apple_052_medium_score_4",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      -13.579113056482262,
+      -17.74908287404264,
+      -24.69805829511583
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.811953585417819,
+    "brightness": 1.0806217422087314,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_053_medium_score_4_aug06",
+    "source_id": "apple_053_medium_score_4",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      -2.390017343674632,
+      14.068769553781571,
+      -9.11456296692163
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.050728739938584,
+    "brightness": 0.9448435923551776,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_094_medium_score_4_aug06",
+    "source_id": "apple_094_medium_score_4",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      22.849033597522848,
+      4.938027586615817,
+      17.304928190349592
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0667093046070129,
+    "brightness": 0.9274171252335001,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_096_medium_score_4_aug06",
+    "source_id": "apple_096_medium_score_4",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      1.258288294472198,
+      -20.311217395199915,
+      19.555764930212703
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1446263224037165,
+    "brightness": 0.9021557376170246,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_067_medium_score_5_aug06",
+    "source_id": "apple_067_medium_score_5",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      14.949465102039134,
+      11.101206945137534,
+      20.924541836284632
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8244981156196961,
+    "brightness": 0.9799524034669927,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_028_medium_score_6_aug06",
+    "source_id": "apple_028_medium_score_6",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -10.200120117576855,
+      -13.345558645866602,
+      23.35356054601059
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1804286925181078,
+    "brightness": 0.9314465700094738,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_102_medium_score_4_aug07",
+    "source_id": "apple_102_medium_score_4",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      22.924156389360256,
+      14.524284718912114,
+      9.16756086724623
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8100253169439429,
+    "brightness": 0.9219183778265709,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_040_medium_score_4_aug07",
+    "source_id": "apple_040_medium_score_4",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      7.784542427808923,
+      1.1608312846365756,
+      13.339482955781556
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.165501656066299,
+    "brightness": 1.004987198384458,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_052_medium_score_4_aug07",
+    "source_id": "apple_052_medium_score_4",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      -18.394598829467213,
+      22.25625453235733,
+      -22.53304019566041
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0048617233789499,
+    "brightness": 0.9401361709079528,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_053_medium_score_4_aug07",
+    "source_id": "apple_053_medium_score_4",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      -12.860146289828883,
+      -22.999641873839586,
+      14.626492654332779
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1239789064998569,
+    "brightness": 0.9096390346660798,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_094_medium_score_4_aug07",
+    "source_id": "apple_094_medium_score_4",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      19.03017378527513,
+      18.81035140022491,
+      -3.432849718209141
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9248539464731412,
+    "brightness": 0.9752794425777344,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_096_medium_score_4_aug07",
+    "source_id": "apple_096_medium_score_4",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      -8.928540145739362,
+      -18.337967148183427,
+      15.278988696225184
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0825223770827113,
+    "brightness": 0.9419148738390157,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_067_medium_score_5_aug07",
+    "source_id": "apple_067_medium_score_5",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      -9.226483423424913,
+      -20.608835558446636,
+      23.665317938218273
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1159029661711677,
+    "brightness": 0.9992754396796906,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_028_medium_score_6_aug07",
+    "source_id": "apple_028_medium_score_6",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      -6.236801310531909,
+      -16.52612694144576,
+      16.36335978877431
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.165114632328864,
+    "brightness": 0.9748409789479315,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_102_medium_score_4_aug08",
+    "source_id": "apple_102_medium_score_4",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      -23.56680779723594,
+      5.278446593075575,
+      2.438324854072821
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8493378201487729,
+    "brightness": 1.0228543588197916,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_040_medium_score_4_aug08",
+    "source_id": "apple_040_medium_score_4",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -23.987490892091323,
+      1.5845869030319584,
+      20.998809005580846
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8660979697947097,
+    "brightness": 0.9566920841887075,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_052_medium_score_4_aug08",
+    "source_id": "apple_052_medium_score_4",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -6.816097325701293,
+      12.787875862815582,
+      -20.75120065871842
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9392983070808099,
+    "brightness": 0.9172588246850125,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_053_medium_score_4_aug08",
+    "source_id": "apple_053_medium_score_4",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      5.35539166799396,
+      -16.7296825233841,
+      0.6779223377452475
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9436035748752267,
+    "brightness": 0.9993672370821334,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_094_medium_score_4_aug08",
+    "source_id": "apple_094_medium_score_4",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      2.622212624133585,
+      -14.526616017477084,
+      23.945663665330784
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9451809686431454,
+    "brightness": 0.9750953663245032,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_096_medium_score_4_aug08",
+    "source_id": "apple_096_medium_score_4",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      -13.402196573624476,
+      -2.5048794345202126,
+      12.435306959866168
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1124217810198165,
+    "brightness": 0.9886860912234526,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_067_medium_score_5_aug08",
+    "source_id": "apple_067_medium_score_5",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      13.217026643824816,
+      21.240133588395437,
+      2.142837771857952
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1247981625363899,
+    "brightness": 1.0333373283999667,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_028_medium_score_6_aug08",
+    "source_id": "apple_028_medium_score_6",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      -15.841313089266922,
+      -8.868869799298068,
+      16.592085908935452
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0308790294853096,
+    "brightness": 1.001378033502811,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_102_medium_score_4_aug09",
+    "source_id": "apple_102_medium_score_4",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      7.075638003558218,
+      0.6009326581888175,
+      -8.268385899527804
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8571279948805877,
+    "brightness": 1.0550323441221447,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_040_medium_score_4_aug09",
+    "source_id": "apple_040_medium_score_4",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -11.953758315725672,
+      -22.472035621230933,
+      -6.032340174013694
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.2337634470172218,
+    "brightness": 0.9750826679622766,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_052_medium_score_4_aug09",
+    "source_id": "apple_052_medium_score_4",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      -10.236145808532966,
+      12.566565055225205,
+      9.695500575790987
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.931911015196395,
+    "brightness": 1.0009578507155046,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_053_medium_score_4_aug09",
+    "source_id": "apple_053_medium_score_4",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -7.5869542915013675,
+      -22.63539355034454,
+      -22.76091146173463
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0748443933713951,
+    "brightness": 1.0926829768782582,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_094_medium_score_4_aug09",
+    "source_id": "apple_094_medium_score_4",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      13.324297092085274,
+      -13.606735249893765,
+      -4.609328468377406
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0669361099950148,
+    "brightness": 1.009742184517006,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_096_medium_score_4_aug09",
+    "source_id": "apple_096_medium_score_4",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      8.13830278088507,
+      -21.039697545250757,
+      -2.764079219578125
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.188005955086573,
+    "brightness": 1.019633826477655,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_067_medium_score_5_aug09",
+    "source_id": "apple_067_medium_score_5",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      0.601051718112771,
+      12.255001494763164,
+      1.8656777848224237
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0890574584106703,
+    "brightness": 1.0384649477472956,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_028_medium_score_6_aug09",
+    "source_id": "apple_028_medium_score_6",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -12.704395021970704,
+      1.4293608842500696,
+      14.320783981474364
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.139776575671121,
+    "brightness": 0.9147776160714669,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_102_medium_score_4_aug10",
+    "source_id": "apple_102_medium_score_4",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      5.952929769217846,
+      9.817752659049503,
+      19.457530024131856
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8603390563600817,
+    "brightness": 0.9492828303219891,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_040_medium_score_4_aug10",
+    "source_id": "apple_040_medium_score_4",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      23.94167688686545,
+      11.57209772565789,
+      -9.864938392833345
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0696699493523163,
+    "brightness": 0.9091103309640471,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_052_medium_score_4_aug10",
+    "source_id": "apple_052_medium_score_4",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -19.03597359897215,
+      -12.317320603782743,
+      -18.465027902772935
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0501081732792215,
+    "brightness": 0.9461600701058105,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_053_medium_score_4_aug10",
+    "source_id": "apple_053_medium_score_4",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      -6.06590394990652,
+      0.2778094191935807,
+      -10.72698615781098
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9214426326599279,
+    "brightness": 1.008513037813082,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_094_medium_score_4_aug10",
+    "source_id": "apple_094_medium_score_4",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      6.847580095571786,
+      -3.3309906777705187,
+      11.8378735025005
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1910205766056643,
+    "brightness": 1.034232152533034,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_096_medium_score_4_aug10",
+    "source_id": "apple_096_medium_score_4",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      22.62647587873056,
+      8.34523516555653,
+      -24.921377932423795
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.21655917270219,
+    "brightness": 0.9862297802439532,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_067_medium_score_5_aug10",
+    "source_id": "apple_067_medium_score_5",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      21.444506893227917,
+      -5.664480916252572,
+      -5.267324917603531
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1279051135953724,
+    "brightness": 1.0890912925837117,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_028_medium_score_6_aug10",
+    "source_id": "apple_028_medium_score_6",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      16.746036763464865,
+      0.2452472702217392,
+      -18.111542258168306
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9111275830542122,
+    "brightness": 1.058233448349252,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_102_medium_score_4_aug11",
+    "source_id": "apple_102_medium_score_4",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -1.8062066405697301,
+      5.786748135673637,
+      20.494663221016133
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1908186850438576,
+    "brightness": 0.9685592224715546,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_040_medium_score_4_aug11",
+    "source_id": "apple_040_medium_score_4",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      20.544266196482184,
+      -24.554293565623592,
+      -0.012591825537562329
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1261502023674956,
+    "brightness": 1.0483832609560912,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_052_medium_score_4_aug11",
+    "source_id": "apple_052_medium_score_4",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      22.132280483022647,
+      15.555177700574454,
+      3.7022936657934657
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1523044078606661,
+    "brightness": 0.9905141849605464,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_053_medium_score_4_aug11",
+    "source_id": "apple_053_medium_score_4",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      14.73377498690484,
+      -8.809215311048206,
+      21.433587341832236
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1240726930456446,
+    "brightness": 1.0727334261797439,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_094_medium_score_4_aug11",
+    "source_id": "apple_094_medium_score_4",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      14.139536678444117,
+      -15.902090275676844,
+      22.999632016197836
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8687962091331254,
+    "brightness": 0.9322782820608435,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_096_medium_score_4_aug11",
+    "source_id": "apple_096_medium_score_4",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      19.424281526870004,
+      15.180300562130192,
+      -13.13150950230028
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1065815523375446,
+    "brightness": 0.9720252787039579,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_067_medium_score_5_aug11",
+    "source_id": "apple_067_medium_score_5",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      13.17540753710626,
+      24.38286738461352,
+      16.4784327829626
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9714774427866785,
+    "brightness": 1.038496437165883,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_028_medium_score_6_aug11",
+    "source_id": "apple_028_medium_score_6",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      -7.224277276512293,
+      -10.285340377952506,
+      -16.686661311933364
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0027372984960723,
+    "brightness": 1.0044218026078582,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_102_medium_score_4_aug12",
+    "source_id": "apple_102_medium_score_4",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -1.1328734366398514,
+      21.46893224465544,
+      20.265717009266325
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.009746895185312,
+    "brightness": 1.0352110304694193,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_040_medium_score_4_aug12",
+    "source_id": "apple_040_medium_score_4",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -14.133599218823445,
+      -9.60177201986262,
+      21.9379065376162
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.06010303916455,
+    "brightness": 0.9973381321384606,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_052_medium_score_4_aug12",
+    "source_id": "apple_052_medium_score_4",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      6.657525424375105,
+      -18.55726426222911,
+      2.0550846507569567
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1519286309564558,
+    "brightness": 1.0812054208615456,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_053_medium_score_4_aug12",
+    "source_id": "apple_053_medium_score_4",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      24.428108003439675,
+      -8.324417955657093,
+      -10.095968560465623
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.083145953868358,
+    "brightness": 0.9920687739159734,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_094_medium_score_4_aug12",
+    "source_id": "apple_094_medium_score_4",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      17.35622569455151,
+      10.015295947483011,
+      19.822915527863607
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.2094999668790243,
+    "brightness": 1.0961757859799242,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_096_medium_score_4_aug12",
+    "source_id": "apple_096_medium_score_4",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      2.519189895244512,
+      16.287023579069547,
+      22.235444073777714
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8025595713900152,
+    "brightness": 1.013884144996112,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_067_medium_score_5_aug12",
+    "source_id": "apple_067_medium_score_5",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      -5.342352072739182,
+      -3.197023867258469,
+      20.867843856294996
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9567703947056299,
+    "brightness": 0.9167492081971307,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_028_medium_score_6_aug12",
+    "source_id": "apple_028_medium_score_6",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -0.9029082519794578,
+      -16.22542508489193,
+      0.7593405579613979
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9143309890223624,
+    "brightness": 1.0202263077212632,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_102_medium_score_4_aug13",
+    "source_id": "apple_102_medium_score_4",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -2.2129375634016064,
+      -0.4601564572836061,
+      -2.1527132666110838
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.969923981999932,
+    "brightness": 0.9361927081705285,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_040_medium_score_4_aug13",
+    "source_id": "apple_040_medium_score_4",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      5.5654739784580585,
+      3.6678271383852987,
+      1.717625792540705
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9869914074853895,
+    "brightness": 0.9420073542468312,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_052_medium_score_4_aug13",
+    "source_id": "apple_052_medium_score_4",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      5.566373841932936,
+      -18.359075890942545,
+      -19.458016048498855
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1833812631174108,
+    "brightness": 0.9268514556336591,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_053_medium_score_4_aug13",
+    "source_id": "apple_053_medium_score_4",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -11.32578941484656,
+      7.359013251221867,
+      7.900647225180478
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.2240118851129314,
+    "brightness": 0.9348305044892957,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_094_medium_score_4_aug13",
+    "source_id": "apple_094_medium_score_4",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      18.125446176277983,
+      -0.06270633816978233,
+      -9.300561603770802
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0475874207283964,
+    "brightness": 1.0446743166086054,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug01",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      16.101338927921773,
+      -12.235632087518116,
+      17.915016847088992
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0948357826430335,
+    "brightness": 1.0464791445256083,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug01",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -5.810115715011971,
+      -0.4764557167756074,
+      1.142446602647329
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.163516254970416,
+    "brightness": 0.9003962420429393,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug01",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -8.28969151158881,
+      10.933440447249268,
+      11.152868277970704
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0443627796356338,
+    "brightness": 0.9951627209848163,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug02",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -8.667506465409442,
+      -22.655272232195994,
+      -14.697578002029626
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.2388310172726786,
+    "brightness": 1.067830547865497,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug02",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      15.597346688666327,
+      0.6365994757142275,
+      -19.479835635412634
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.2350703657385391,
+    "brightness": 1.051124545263458,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug02",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -10.145348195071557,
+      -18.513441785385954,
+      -17.75355781517305
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8928704963798819,
+    "brightness": 1.0784652535333419,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug03",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -1.8799716894172747,
+      11.1894868851115,
+      6.890119627440772
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1276822328077125,
+    "brightness": 1.0172687852724933,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug03",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      9.695450589341533,
+      -21.236664845545345,
+      3.922175188306891
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1837299736403064,
+    "brightness": 1.076511525297935,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug03",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -12.896221041271632,
+      8.091136367258848,
+      18.047228531162006
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1235652107072434,
+    "brightness": 0.9498198669846459,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug04",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      1.7274279646725574,
+      10.144894483236513,
+      7.382279462649102
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9658063631873857,
+    "brightness": 1.093124871171666,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug04",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      18.255161253765195,
+      1.9075310326462471,
+      -5.552231239509396
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1154482425687522,
+    "brightness": 1.007347769869544,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug04",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      8.80593802724755,
+      14.36652087514792,
+      1.893524344750812
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8681791524510479,
+    "brightness": 0.9519210250596691,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug05",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      -11.027093067104976,
+      5.093434943618242,
+      -24.753296604895546
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8733073357152817,
+    "brightness": 0.971425017035656,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug05",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      4.05922982972108,
+      -3.9475079868248315,
+      -3.3338870685073303
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9160101976694321,
+    "brightness": 1.0514677532316519,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug05",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -14.723802346678843,
+      -16.745100004812116,
+      -5.250051074137751
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0166824011058395,
+    "brightness": 1.0883460573099193,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug06",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -14.275337357211942,
+      10.09778323413444,
+      -15.741648649241984
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8757528949421429,
+    "brightness": 1.0761943586518992,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug06",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      21.32121298979599,
+      2.2629798649973765,
+      1.114834801749847
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1895812540560902,
+    "brightness": 1.0142358455922953,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug06",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      19.268827425253335,
+      5.625191672770548,
+      -4.2810882089887805
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1114661384770277,
+    "brightness": 1.0488337109097579,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug07",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      12.700217327888595,
+      -21.88417903753181,
+      -18.492188192046882
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8348903082856383,
+    "brightness": 1.0199822833783316,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug07",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -2.200891145905011,
+      22.4682559672366,
+      21.90890180103161
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1009755787078381,
+    "brightness": 1.083258048976847,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug07",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      -19.447716460895087,
+      22.325433171461846,
+      -10.23424632382372
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.205515426119363,
+    "brightness": 1.026746311749261,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug08",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -8.901122564576795,
+      18.74972075507523,
+      -20.18547200347207
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0445764087561307,
+    "brightness": 1.0940180804737252,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug08",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      7.193775761441792,
+      13.626353021647667,
+      5.465900833929503
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1815586920622936,
+    "brightness": 0.9133462045134934,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug08",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -7.9922098296818795,
+      -21.55806217420228,
+      -23.953461773882168
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0299229686579043,
+    "brightness": 0.9021039981194751,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug09",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -15.686695139861856,
+      -11.00004583758123,
+      -16.342406943856332
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9102670550862996,
+    "brightness": 0.9883342088315143,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug09",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -18.15466265851562,
+      -15.327774902850239,
+      -14.798276256373393
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9299913361024179,
+    "brightness": 1.0092417207106885,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug09",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      6.903561474392532,
+      -17.440221475638396,
+      -12.489363346421023
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1494616005646667,
+    "brightness": 1.0621394306365368,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug10",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      -22.617661801037812,
+      13.77652898980184,
+      16.225238955726148
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0200635718331539,
+    "brightness": 0.9623708649919123,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug10",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      -8.836125680097012,
+      -4.228179421579746,
+      5.899945952494829
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9477985752553606,
+    "brightness": 0.9705571825066642,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug10",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -13.08206419266426,
+      5.663303833031609,
+      2.680519478781868
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.2213277747856828,
+    "brightness": 0.9795325893468253,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug11",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      -19.083736800720757,
+      20.71462067317971,
+      -1.120764218046567
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.2007313374888553,
+    "brightness": 1.0923966593940455,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug11",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -12.867228115271256,
+      -7.775485540206052,
+      11.31411095351337
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8309308396303648,
+    "brightness": 1.073619839042275,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug11",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      8.936548594200751,
+      12.837245846066068,
+      -15.403285439761449
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8043444383804506,
+    "brightness": 1.0817937844643357,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug12",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -8.994240209885668,
+      -23.405844631692794,
+      18.204810841657363
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9005438208264054,
+    "brightness": 0.9200159068532398,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug12",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      24.847968444717083,
+      3.2856648821510177,
+      -5.5383986148819915
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1500012722778543,
+    "brightness": 0.9793024994852678,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug12",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      8.943490375800359,
+      17.276606814336326,
+      -15.85286509652195
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8457674256755976,
+    "brightness": 1.0365946837492037,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug13",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      9.21327830379429,
+      -12.202674731391294,
+      18.64810009421351
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0136752012645718,
+    "brightness": 0.9685798279493928,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug13",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      22.893367147128224,
+      -3.6772573544026343,
+      -8.351890846833047
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9058792744211738,
+    "brightness": 0.9276863492495772,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug13",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      0.7293736584719994,
+      -14.185832473987336,
+      -14.029239191703768
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.861410526851733,
+    "brightness": 0.9713439828619963,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug14",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      17.033060951812125,
+      -4.877383633540127,
+      -24.132755848155306
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9636607158571431,
+    "brightness": 1.0120238098857577,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug14",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      22.174598027713735,
+      13.796383270755804,
+      9.406290432941653
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0721849464324775,
+    "brightness": 1.0475053607479836,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug14",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -22.82157870441634,
+      -13.846071910971618,
+      -24.303515509349783
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.167811660632493,
+    "brightness": 0.9367792228366356,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug15",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      -5.652323427999384,
+      22.19742136288393,
+      -6.301163263450306
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9966897648150078,
+    "brightness": 0.9821414471253749,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug15",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -6.8812368413114875,
+      -22.064556601475378,
+      12.947598282293903
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1771668443253072,
+    "brightness": 1.002320938099207,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug15",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -0.06209777894792978,
+      -1.5898442726211819,
+      -13.844594720574872
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.878786331521241,
+    "brightness": 1.0544734892195176,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug16",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      -12.9519617535093,
+      14.381605222088808,
+      5.249498479301103
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9222875219193267,
+    "brightness": 1.075702881112546,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug16",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      24.337443988834487,
+      -4.842122365648166,
+      -2.1716095746899526
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9840171905586093,
+    "brightness": 0.9182138154025222,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug16",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -23.311141123207126,
+      -21.935174865914668,
+      -9.396049637060644
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0761360428895004,
+    "brightness": 0.9557035192383049,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug17",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      -16.732525874141828,
+      -20.648655356902058,
+      -1.8677527725350238
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0409998661969793,
+    "brightness": 1.0673204004769288,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug17",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      18.328232504107156,
+      14.61887755456982,
+      -15.710978503919238
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8705076343359075,
+    "brightness": 1.0941152749652576,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug17",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      8.807123929544211,
+      12.358791265447486,
+      13.932077862497827
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9796420933879263,
+    "brightness": 0.9289634124139546,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug18",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      24.366676826930657,
+      -4.740647551609062,
+      -20.218226992328027
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1721963329621892,
+    "brightness": 1.0551734006695659,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug18",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      14.88952147274749,
+      -10.326621552274485,
+      -15.107140541012626
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9802844704188907,
+    "brightness": 0.9601014597406625,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug18",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      17.807754643031437,
+      -17.433662199291145,
+      -2.802143978042988
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8477839235816144,
+    "brightness": 0.9112225882552777,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug19",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      -0.8448491461291603,
+      18.816803683779604,
+      -9.68998080239783
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.975607359032252,
+    "brightness": 1.0837812538637266,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug19",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      17.405822016889545,
+      -0.6373268612709744,
+      10.710734842035372
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9957694661904601,
+    "brightness": 0.9618166423869682,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug19",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      14.43393968324689,
+      18.895163270413015,
+      18.934515331721357
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.2205596346340173,
+    "brightness": 0.9866484740096756,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug20",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      15.3723398499451,
+      -6.497466955229292,
+      -14.32202266499742
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.842819569564418,
+    "brightness": 1.0588197748650492,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug20",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -7.76375456588314,
+      -11.60136643941737,
+      10.844149132322599
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.090749756319495,
+    "brightness": 1.0875517983157337,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug20",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -18.771187178882727,
+      5.3611085958775355,
+      20.97713824251192
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.2111635121948738,
+    "brightness": 1.0515388824515925,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug21",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -11.318537503202636,
+      19.89789952715659,
+      22.297697619471464
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9537478687916807,
+    "brightness": 0.910732938308127,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug21",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -21.259936295836873,
+      -23.180975986551104,
+      16.12085585060128
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8150036903924859,
+    "brightness": 0.9566834818253152,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug21",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -9.862978462051474,
+      8.653596924699997,
+      -8.477944541847414
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9598375297701657,
+    "brightness": 0.9261675513587726,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug22",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      -23.058293348275004,
+      -14.375188296861092,
+      7.306164568049766
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0392874180234786,
+    "brightness": 1.0545254567222377,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug22",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      -2.890821005651155,
+      -17.41706236720185,
+      -24.35523284719105
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8685629194673667,
+    "brightness": 1.05086274084309,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug22",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      2.6498758887326055,
+      6.6014529669136515,
+      4.278583568381205
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8827026127993526,
+    "brightness": 0.9042124346901573,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug23",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      24.857537372036532,
+      23.926824284224637,
+      -9.79437163894737
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8219094538136267,
+    "brightness": 0.9627043568726387,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug23",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      -11.27343115794771,
+      8.27904496467761,
+      12.827198406708831
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0126397653698749,
+    "brightness": 0.9788796923506667,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug23",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      20.120705735945677,
+      19.792267482514475,
+      0.37635763390554544
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0213426576491176,
+    "brightness": 1.038585452983311,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug24",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      -24.56017616529672,
+      -12.300959435041603,
+      16.494803644009814
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1460009692914848,
+    "brightness": 0.9200431085620504,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug24",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      2.5258410153385995,
+      20.806035195515022,
+      -16.832633042724204
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.2191925286754377,
+    "brightness": 1.0059445236986502,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug24",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      -17.918091324919985,
+      3.564825629293562,
+      12.141262504740844
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0646703361128687,
+    "brightness": 0.9556619614752379,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug25",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      -10.22996513727707,
+      -5.535186887244116,
+      11.929298328340977
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9520901370053663,
+    "brightness": 1.0447787841098606,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug25",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      -12.813448635723502,
+      10.254126954326487,
+      17.81513930127238
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0509182322125552,
+    "brightness": 1.099992094160463,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug25",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      -5.607814444036862,
+      20.252341490016427,
+      2.847998515960189
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1067309155281495,
+    "brightness": 1.0363107887830494,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug26",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -16.713519701501127,
+      16.220865274008553,
+      -5.234510278809456
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8812868249506448,
+    "brightness": 0.9248145583350965,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug26",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -0.2541016333562638,
+      -2.751461614750454,
+      10.944196094902296
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0569114959615007,
+    "brightness": 0.9576617871492997,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug26",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      -16.52543498350808,
+      21.442871945106596,
+      -18.37527456406604
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.943197383449351,
+    "brightness": 0.993162286531883,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug27",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      -18.319257116113047,
+      1.4375804060642814,
+      -24.958339924881194
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.049858642306,
+    "brightness": 0.9837510515506027,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug27",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -15.767918218872822,
+      -14.332564295742445,
+      12.707387776000282
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9898611441212459,
+    "brightness": 0.972855264757489,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug27",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -8.160652617034149,
+      -21.67314839664619,
+      12.409958706654713
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1368465682011555,
+    "brightness": 0.9249049143497218,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug28",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      -13.09685606131399,
+      -19.808780969831535,
+      11.47204827600433
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.2451150387675454,
+    "brightness": 1.0197053326751306,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug28",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      20.304639472317724,
+      -24.848735235244433,
+      20.638577957571172
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0169354090670886,
+    "brightness": 1.051303180319637,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug28",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      22.866204167282802,
+      -5.8089342799340535,
+      11.583990821436032
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9741606393819413,
+    "brightness": 1.0270291517698182,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug29",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      -2.977762118542781,
+      17.965450820843216,
+      12.449489462446635
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.2258874339292176,
+    "brightness": 1.0179631138239695,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug29",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      -6.019363802458965,
+      10.604847973787273,
+      17.6787812756264
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1688398106652929,
+    "brightness": 1.063556704146165,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug29",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -4.05271816566211,
+      3.939787376325725,
+      -5.390619204584457
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9330848660222099,
+    "brightness": 1.0066557498773732,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug30",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      -15.325749988693643,
+      -18.661547011084494,
+      -12.73447113420239
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0867412919775283,
+    "brightness": 0.9980770160287517,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug30",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      8.27942462056081,
+      4.925835860379529,
+      -3.776933714804148
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0464142441964797,
+    "brightness": 0.9844033189890211,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug30",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      0,
+      2
+    ],
+    "rotation_angles_deg": [
+      -0.5622352427603019,
+      -22.36323284013972,
+      -15.664391530310706
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.2203553620380083,
+    "brightness": 1.015849510120454,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug31",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -4.069415639158798,
+      7.971396418294859,
+      -4.9596428095278355
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.187752934777751,
+    "brightness": 1.0057364569268625,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug31",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      2.0440526331172535,
+      -23.36759091907192,
+      19.60509527145625
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8409722994219841,
+    "brightness": 0.9536794737070345,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug31",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      0,
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -8.9825331136188,
+      1.8333123195136132,
+      5.3037933500370436
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0214668731825547,
+    "brightness": 1.0892393863274108,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug32",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      16.285785631563066,
+      -1.301868231462329,
+      19.514058148488758
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.1525258191327576,
+    "brightness": 0.9668896059251054,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug32",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -2.6708206422141387,
+      0.8071495967892766,
+      9.203572995115977
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.2200775292725736,
+    "brightness": 0.9253820988652094,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug32",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      -6.0856971946813765,
+      2.361608627395846,
+      9.180831389902352
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0721213698290533,
+    "brightness": 1.0266504322960328,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug33",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      22.142562076193038,
+      -9.564350828923619,
+      10.438560295427301
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.8983808098316388,
+    "brightness": 0.9799517709651993,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug33",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      14.285330664644185,
+      -6.889538559469621,
+      -3.5398089921646765
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.2253818824586034,
+    "brightness": 0.9380963398495158,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug33",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -13.252109661506767,
+      11.943565661767437,
+      7.550367916841303
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9743808497816391,
+    "brightness": 0.9258477669075471,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug34",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      1
+    ],
+    "rotation_angles_deg": [
+      9.964099439706743,
+      9.961431899832526,
+      -10.5989084003272
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.182723237402356,
+    "brightness": 0.9546935861428913,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug34",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      0,
+      1
+    ],
+    "rotation_angles_deg": [
+      -9.646444810059984,
+      8.216148057366595,
+      -17.900839369328708
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.940679949020742,
+    "brightness": 0.9821843363356197,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug34",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      2
+    ],
+    "rotation_angles_deg": [
+      -18.17060436385874,
+      21.144597364424747,
+      19.847327353396757
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9779245269955369,
+    "brightness": 1.0057229903983018,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug35",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [],
+    "rotation_angles_deg": [
+      17.71499448194318,
+      -14.42899794693379,
+      5.163413654772498
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 0.9537643022324254,
+    "brightness": 0.9905312246883993,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_117_high_score_10_aug35",
+    "source_id": "apple_117_high_score_10",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      6.376055813187158,
+      11.82173789945979,
+      9.356172349971466
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.2232389600807558,
+    "brightness": 1.0903786308077514,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_098_high_score_10_aug35",
+    "source_id": "apple_098_high_score_10",
+    "flip_axes": [
+      1,
+      2
+    ],
+    "rotation_angles_deg": [
+      -12.022803713151465,
+      2.285779232854633,
+      -9.590253714147835
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.197608155227845,
+    "brightness": 0.9938367311509577,
+    "noise_std": 0.01
+  },
+  {
+    "selected_id": "apple_058_high_score_8_aug36",
+    "source_id": "apple_058_high_score_8",
+    "flip_axes": [
+      0
+    ],
+    "rotation_angles_deg": [
+      22.413826901048935,
+      -20.86443578095065,
+      -20.107722813579215
+    ],
+    "elastic_alpha": 4.0,
+    "elastic_sigma": 5.0,
+    "gamma": 1.0607088211247797,
+    "brightness": 0.9051974492648459,
+    "noise_std": 0.01
+  }
+]
