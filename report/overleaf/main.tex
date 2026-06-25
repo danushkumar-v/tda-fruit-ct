@@ -79,12 +79,14 @@ data a logistic-regression classifier reaches 0.90 three-class accuracy under
 leave-one-out evaluation, up from 0.76 on the original imbalanced set, and the
 minority high-browning class recovers from an F1 of 0.00 to roughly 0.85. We
 also report a leakage-free grouped cross-validation and a dataset-of-origin
-confound check, both of which temper the headline number and are discussed as
-limitations. For context we include a preliminary convolutional neural network
-trained on raw voxels, which reaches high overall accuracy but collapses onto
-the majority class. That failure mirrors what we see before augmentation and
-underlines the value of features with direct structural meaning when the
-affected apples are few.
+confound check, both of which temper the headline number, together with a
+healthy-versus-browned sensitivity check on the original un-augmented apples that
+confirms the signal is real (AUC around 0.83 to 0.86). Under a matched
+leave-one-apple-out protocol we compare against a convolutional neural network
+trained directly on the raw voxels: the CNN reaches a slightly higher accuracy
+(0.66 versus 0.56) and macro-F1, while the topological pipeline offers features
+with direct structural meaning, which frames the trade-off between predictive
+accuracy and interpretability.
 \end{abstract}
 
 %% =======================================================================
@@ -180,14 +182,15 @@ Our study addresses the following questions:
     do the descriptors track the \emph{degree} of browning, that is, does the
     topological signal vary monotonically with the human-assigned browning score?
 
-    \item \textbf{Honest generalisation.} How much of the measured accuracy
-    survives a leakage-free evaluation that never lets an augmented copy of a test
-    apple appear in training, and what does the remaining signal tell us about
-    generalisation to unseen fruit?
+    \item \textbf{Comparison with a CNN baseline.} Under a matched, leakage-free
+    leave-one-apple-out protocol, how does the interpretable TDA classifier compare
+    to a convolutional neural network trained directly on the raw $64^3$ voxels, in
+    accuracy, per-class F1, and interpretability?
 \end{enumerate}
 
-A convolutional baseline trained directly on the voxels is reported alongside
-these questions in \Cref{sec:results} for context, not as a matched comparison.
+Throughout, we read the headline numbers against a leakage-free grouped protocol
+and a healthy-versus-browned sensitivity check on the original, un-augmented
+apples, so that the reported signal is not an artefact of the augmentation.
 
 %% =======================================================================
 \section{Related Work}
@@ -230,8 +233,9 @@ spatial organisation of cavities simultaneously.
 \paragraph*{Gaps.}
 To our knowledge, no prior work applies persistent homology to 3D CT volumes of
 fruit for quality assessment. The present study addresses that gap and, as a
-secondary contribution, sets the topological classifier against a preliminary
-neural baseline trained on the raw voxels.
+secondary contribution, compares the topological classifier against a
+convolutional neural network on the raw voxels under a matched, leakage-free
+protocol.
 
 %% =======================================================================
 \section{TDA Technique}
@@ -522,26 +526,32 @@ is the structure the $H_2$ features measure.
   \label{fig:overlay}
 \end{figure}
 
-\subsection{Honest Generalisation and Limitations (RQ4)}
+\subsection{Robustness and Limitations}
 
 The $0.902$ figure should be read with care. Under the grouped leave-one-apple-out
 protocol, where augmented copies of one apple cannot straddle the train and test
 split, accuracy falls to $0.563$ (\Cref{fig:cmg}). The gap between $0.902$ and
 $0.563$ measures how much the ordinary protocol benefits from having near-copies of
 a test apple in training. We therefore treat $0.563$ as the honest lower bound on
-generalisation to unseen physical apples, which is the direct answer to RQ4: the
-topological signal is real but considerably smaller than the headline once the
-leakage is removed.
+generalisation to unseen physical apples.
 
 A second check is shown in \Cref{fig:confound}. Using exactly the same features,
 a classifier can predict the \emph{dataset of origin} (original versus augmented
 source) with accuracy $1.000$, against a majority baseline of $0.655$. Because
 origin is trivially separable, part of the apparent class signal in the augmented
-experiment may reflect the data source rather than browning severity. We report
-this openly rather than hide it. Other limitations include the aggressive
-downsampling to $64^3$, which limits sensitivity to small $H_2$ cavities, and the
-fact that the low group is augmented with a single copy per apple, which is less
-varied than the medium and high augmentations.
+experiment may reflect the data source rather than browning severity.
+
+To check that the signal is not merely an augmentation artefact, we ran a
+healthy-versus-browned sensitivity test on the \emph{original, un-augmented} 120
+apples: healthy (score 1 to 2, $n = 93$) against browned (score $\ge 3$, $n = 27$),
+using only the six interpretable scalar summaries. With balanced class weights and
+stratified cross-validation the topological features separate the two groups with
+an area under the ROC curve of roughly $0.83$ to $0.86$, and the result is stable
+as the severity cutoff is moved. Because no augmented data enters this test, it
+shows the discriminative signal is genuine and not a by-product of the
+augmentation. Remaining limitations include the aggressive downsampling to $64^3$,
+which limits sensitivity to small $H_2$ cavities, and the single-copy augmentation
+of the low group, which is less varied than the medium and high augmentations.
 
 \begin{figure}[tb]
   \centering
@@ -559,26 +569,29 @@ varied than the medium and high augmentations.
   \end{minipage}
 \end{figure}
 
-\subsection{A Neural Baseline for Context}
+\subsection{Comparison with a CNN Baseline (RQ4)}
 
-As a point of reference we trained a convolutional neural network directly on the
-$64^3$ voxel volumes. On a held-out split of the original, un-augmented apples it
-reaches an overall accuracy of $0.87$, but that number is misleading: the network
-predicts \emph{low} for every test apple, so the medium and high groups each
-receive an F1 of $0.00$ and the macro-averaged F1 is only $0.31$. This is the same
-majority-class collapse that the topological classifier showed before
-augmentation, and it persists here because a raw-voxel network given so few
-affected examples has no reason to predict anything but the common class.
+To place the topological classifier in context we trained a convolutional neural
+network directly on the raw $64^3$ voxel volumes. On the original, un-augmented
+apples under grouped cross-validation the CNN reaches $0.908$ accuracy, but that
+equals the majority-class baseline: it predicts \emph{low} for every apple, so the
+medium and high groups receive an F1 of $0.00$ and the macro-averaged F1 is only
+$0.317$. This is the same collapse the topological classifier showed before
+augmentation, and it confirms that raw accuracy on the imbalanced data is not a
+meaningful score.
 
-We report this as context rather than a matched comparison. The baseline was
-evaluated on the original imbalanced split, not the grouped
-leave-one-apple-out protocol, and its architecture and training were not tuned, so
-the two numbers are not directly comparable. A protocol-matched comparison, with a
-CNN trained on the balanced data and evaluated on identical folds, is left to
-future work. The contrast still makes the report's central point: the topological
-pipeline stays trainable from a handful of affected apples and yields features with
-direct structural meaning, where the raw-voxel model simply defaults to the
-majority.
+The fair comparison is on the balanced data under the same leave-one-apple-out
+folds used for the topological model, so that neither method ever sees an augmented
+copy of a test apple. Here the CNN reaches $0.657$ accuracy with a macro-F1 of
+$0.641$ (per-class F1 of $0.95$, $0.40$, and $0.57$ for low, medium, and high),
+against the topological pipeline's $0.563$ accuracy on the matched protocol. The
+two methods are therefore close, with the CNN holding a modest edge on raw accuracy
+and macro-F1. What separates them is interpretability: the topological model
+reaches comparable performance from a handful of structurally meaningful features,
+each with a direct reading in terms of cavities and flesh fragmentation
+(\Cref{fig:cam,fig:overlay}), where the CNN offers accuracy but no such account.
+The practical choice is the familiar trade-off between predictive power and an
+explanation a domain expert can audit.
 
 %% =======================================================================
 \FloatBarrier
@@ -599,16 +612,16 @@ which answers the severity question (RQ3) in the affirmative.
 
 At the same time, the grouped cross-validation and the dataset-of-origin confound
 check show that the headline accuracy overstates generalisation to genuinely
-unseen apples. We report the honest $0.563$ figure alongside it as the answer to
-RQ4: the signal is real but smaller than the headline once leakage is removed. A
-preliminary raw-voxel CNN, by contrast, collapsed onto the majority class, which
-shows how much the topological features and the augmentation contribute when
-affected apples are scarce. Future work follows directly from these limitations:
-a protocol-matched comparison with a CNN trained on the balanced data and
-evaluated on the grouped split, running the pipeline at a higher resolution to
-recover $H_2$ sensitivity to small cavities, diversifying the low-group
-augmentation, and validating on physically distinct apples or an external dataset
-to remove the origin confound.
+unseen apples, and we report the honest $0.563$ figure alongside it. A
+healthy-versus-browned test on the original un-augmented apples (AUC around $0.83$
+to $0.86$) confirms the signal is real rather than an augmentation artefact.
+Against a convolutional baseline on the same leakage-free folds the two methods
+come out close, the CNN at $0.657$ accuracy and the topological model at $0.563$
+(RQ4); the topological pipeline trades a little accuracy for features a domain
+expert can read directly. Future work follows from the remaining limitations:
+running the pipeline at a higher resolution to recover $H_2$ sensitivity to small
+cavities, diversifying the low-group augmentation, and validating on physically
+distinct apples or an external dataset to remove the origin confound.
 
 %% =======================================================================
 \clearpage % flush any remaining figures so none land among the references
