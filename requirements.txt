@@ -12,3 +12,6 @@ jupyter>=1.0
 tqdm>=4.66
 pyyaml>=6.0
 h5py>=3.10
+tifffile>=2023.7        # read raw Kanzi CT TIFF stacks (preprocessing)
+torch>=2.0              # CNN baseline (src/tda_fruit_ct/cnn_baseline.py)
+imbalanced-learn>=0.11  # SMOTE in the binary sensitivity check
